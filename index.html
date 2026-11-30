@@ -60,7 +60,7 @@
             <div class="timeline"><span id="elapsed">0:00</span><div class="trackbar" id="seek" role="slider" aria-label="Progresso da música" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0"><div class="trackbar-fill" id="progress"></div></div><span id="duration">0:00</span></div>
           </div>
         </div>
-        <aside class="queue"><div class="queue-head"><h3>Lista de músicas</h3><span class="queue-count">05 FAIXAS</span></div><div class="track-list" id="track-list"></div><div class="queue-foot"><strong>Uma pequena observação</strong><br>Esta é uma seleção demonstrativa. Em breve, este espaço receberá os vídeos especiais preparados pela equipe do Motiva.</div></aside>
+        <aside class="queue"><div class="queue-head"><h3>Lista de músicas</h3><span class="queue-count">05 FAIXAS</span></div><div class="track-list" id="track-list"></div><div class="queue-foot"><strong>Uma pequena observação</strong><br>Seleção demonstrativa com vídeos de Biblinha e Turminha®. As músicas são disponibilizadas gratuitamente pelo projeto original; crédito: Música: Biblinha e Turminha®.</div></aside>
       </div>
     </section>
     <section class="message wrap reveal" id="mensagem"><blockquote>“Que a alegria do Natal ilumine nossos lares e nos lembre de que os melhores presentes são os momentos que compartilhamos.”</blockquote><p>Com carinho, equipe Motiva</p></section>
@@ -71,11 +71,11 @@
     // Faixas demonstrativas com trechos de uma cantata pública no YouTube.
     // Para substituir: atualize videoId, start e end com os links/tempos enviados pela escola.
     const tracks = [
-      {title:'O que é o Natal?', detail:'Músicas Gospel Kids · Cantata infantil', videoId:'-eROle33mJ4', start:0, symbol:'✧'},
-      {title:'Haja luz', detail:'Tia Mori · Toda a criação canta', videoId:'G81IrWPU1w4', start:0, symbol:'❄'},
-      {title:'Tralalá, Jesus nasceu!', detail:'Tia Mori · Toda a criação canta', videoId:'UaWm5srXqbw', start:0, symbol:'✦'},
-      {title:'Lá na estrebaria', detail:'Tia Mori · Toda a criação canta', videoId:'EnaVYC0CtyQ', start:0, symbol:'✳'},
-      {title:'Um pequeno Natal', detail:'Tia Mori · Cantata infantil', videoId:'QYg5ARTljfE', start:0, symbol:'❋'}
+      {title:'José, Não Tenha Medo!', detail:'Biblinha e Turminha · Cantata infantil', videoId:'MHCAXWQLqqM', start:0, symbol:'✧'},
+      {title:'O Bebê que Pulou de Alegria', detail:'Biblinha e Turminha · Cantata infantil', videoId:'4mHgz07mmSg', start:0, symbol:'❄'},
+      {title:'A Grande Viagem até Belém', detail:'Biblinha e Turminha · Cantata infantil', videoId:'HWrUOOKfN8c', start:0, symbol:'✦'},
+      {title:'Tem Lugar no Meu Coração', detail:'Biblinha e Turminha · Cantata infantil', videoId:'OrXYypBQwJM', start:0, symbol:'✳'},
+      {title:'Jesus Nasceu, Feliz Natal!', detail:'Biblinha e Turminha · Cantata infantil', videoId:'3K7XmlnRTZk', start:0, symbol:'❋'}
     ];
     let current=0, player=null, ready=false, playing=false, ticker=null;
     const $=id=>document.getElementById(id);

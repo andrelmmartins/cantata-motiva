@@ -16,7 +16,9 @@ No final de `index.html`, procure o array `tracks`. Cada faixa tem:
 - `start`: segundo inicial do vídeo;
 - `symbol`: pequeno símbolo decorativo.
 
-As cinco faixas atuais são exemplos temporários de vídeos públicos de cantatas natalinas. Troque os IDs e títulos pelos vídeos selecionados pela escola antes de divulgar a página. A duração é obtida automaticamente do player do YouTube.
+As cinco faixas atuais são exemplos de vídeos com letra da Cantata de Natal da Biblinha e Turminha®. A página do projeto informa que as músicas são gratuitas para apresentações, aulas, projetos e uso em família, solicitando o crédito **“Música: Biblinha e Turminha®”**. Confira as condições atualizadas com o projeto original antes de qualquer uso público/comercial.
+
+Origem: https://biblinhaeturminha.com.br/cantata-de-natal-infantil-biblinha-e-turminha-2026/
 
 ## Recursos
 

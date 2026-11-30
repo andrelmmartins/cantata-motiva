@@ -1,0 +1,34 @@
+# Cantata Motiva
+
+Experiência musical natalina para a comunidade escolar Motiva.
+
+## Rodar localmente
+
+Como é um site estático, basta abrir `index.html` no navegador ou publicar o repositório na Vercel com preset **Other** e sem build command.
+
+## Atualizar os vídeos
+
+No final de `index.html`, procure o array `tracks`. Cada faixa tem:
+
+- `title`: nome da música;
+- `detail`: identificação curta;
+- `videoId`: ID do vídeo do YouTube (o trecho depois de `v=`);
+- `start` e `end`: início e fim do trecho em segundos;
+- `symbol`: pequeno símbolo decorativo.
+
+As cinco faixas atuais são exemplos demonstrativos de uma cantata pública no YouTube. Substitua pelos vídeos selecionados pela escola antes de divulgar a página.
+
+## Recursos
+
+- Player com seleção de faixa, play/pause, anterior/próxima e barra de progresso.
+- Player incorporado em modo de privacidade aprimorada (`youtube-nocookie.com`).
+- Layout responsivo, animações de entrada, parallax visual leve, neve decorativa e profundidade por desfoque/iluminação.
+- Respeita `prefers-reduced-motion`.
+
+## Referências de direção visual
+
+- [Daydream Player — Awwwards](https://awwwards-homepage-clone.vercel.app/): linguagem de player musical e transições.
+- [Christmas Parallax — Bedimcode](https://github.com/bedimcode/responsive-christmas-website-2): atmosfera natalina, parallax e abordagem mobile-first.
+- [Christmas Wonder](https://aboutstefan.dev/work/christmas-wonder/): narrativa sazonal e experiência imersiva.
+
+© 2026 André Martins.

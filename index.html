@@ -71,24 +71,24 @@
     // Faixas demonstrativas com trechos de uma cantata pública no YouTube.
     // Para substituir: atualize videoId, start e end com os links/tempos enviados pela escola.
     const tracks = [
-      {title:'O que é o Natal?', detail:'Cantata infantil · Música 01', videoId:'-eROle33mJ4', start:0, end:150, symbol:'✧'},
-      {title:'Vamos voltar no tempo', detail:'Cantata infantil · Música 02', videoId:'-eROle33mJ4', start:193, end:365, symbol:'❄'},
-      {title:'Maria e José', detail:'Cantata infantil · Música 03', videoId:'-eROle33mJ4', start:369, end:534, symbol:'✦'},
-      {title:'Noite de paz, promessa de amor', detail:'Cantata infantil · Música 04', videoId:'-eROle33mJ4', start:563, end:810, symbol:'✳'},
-      {title:'Glória nas alturas!', detail:'Cantata infantil · Música 05', videoId:'-eROle33mJ4', start:833, end:1016, symbol:'❋'}
+      {title:'O que é o Natal?', detail:'Músicas Gospel Kids · Cantata infantil', videoId:'-eROle33mJ4', start:0, end:0, symbol:'✧'},
+      {title:'Haja luz', detail:'Tia Mori · Toda a criação canta', videoId:'G81IrWPU1w4', start:0, end:0, symbol:'❄'},
+      {title:'Tralalá, Jesus nasceu!', detail:'Tia Mori · Toda a criação canta', videoId:'UaWm5srXqbw', start:0, end:0, symbol:'✦'},
+      {title:'Lá na estrebaria', detail:'Tia Mori · Toda a criação canta', videoId:'EnaVYC0CtyQ', start:0, end:0, symbol:'✳'},
+      {title:'Um pequeno Natal', detail:'Tia Mori · Cantata infantil', videoId:'QYg5ARTljfE', start:0, end:0, symbol:'❋'}
     ];
     let current=0, player=null, ready=false, playing=false, ticker=null;
     const $=id=>document.getElementById(id);
     const format=s=>{s=Math.max(0,Math.floor(s||0));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
     function renderList(){ $('track-list').innerHTML=tracks.map((t,i)=>'<button class="track '+(i===current?'active':'')+'" data-index="'+i+'"><span class="track-thumb">'+t.symbol+'</span><span><span class="track-name">'+t.title+'</span><span class="track-detail">'+t.detail+'</span></span><span class="track-number">'+String(i+1).padStart(2,'0')+'</span></button>').join('');document.querySelectorAll('.track').forEach(b=>b.addEventListener('click',()=>selectTrack(Number(b.dataset.index),true))); }
-    function updateMeta(){const t=tracks[current];$('current-title').textContent=t.title;$('current-sub').textContent=t.detail;renderList();$('duration').textContent=format(t.end-t.start);}
+    function updateMeta(){const t=tracks[current];$('current-title').textContent=t.title;$('current-sub').textContent=t.detail;renderList();$('duration').textContent='--:--';}
     function selectTrack(i,autoplay){current=(i+tracks.length)%tracks.length;updateMeta();$('progress').style.width='0%';$('elapsed').textContent='0:00';if(ready){player.loadVideoById({videoId:tracks[current].videoId,startSeconds:tracks[current].start});if(!autoplay)player.pauseVideo();}}
-    function onYouTubeIframeAPIReady(){player=new YT.Player('youtube-player',{width:'100%',height:'100%',videoId:tracks[0].videoId,playerVars:{start:tracks[0].start,controls:1,rel:0,playsinline:1,modestbranding:1,enablejsapi:1},events:{onReady:()=>{ready=true;$('player-placeholder').style.display='none';updateMeta()},onStateChange:e=>{playing=e.data===YT.PlayerState.PLAYING;$('toggle').textContent=playing?'Ⅱ':'▶';if(playing&&!ticker)ticker=setInterval(tick,500);if(!playing&&ticker){clearInterval(ticker);ticker=null}}}});}
+    function onYouTubeIframeAPIReady(){player=new YT.Player('youtube-player',{width:'100%',height:'100%',videoId:tracks[0].videoId,playerVars:{start:tracks[0].start,controls:1,rel:0,playsinline:1,modestbranding:1,enablejsapi:1},events:{onReady:()=>{ready=true;$('player-placeholder').style.display='none';updateMeta()},onStateChange:e=>{playing=e.data===YT.PlayerState.PLAYING;$('toggle').textContent=playing?'Ⅱ':'▶';if(playing&&!ticker)ticker=setInterval(tick,500);if(!playing&&ticker){clearInterval(ticker);ticker=null}if(e.data===YT.PlayerState.ENDED)selectTrack(current+1,true)}}});}
     window.onYouTubeIframeAPIReady=onYouTubeIframeAPIReady;
-    function tick(){if(!ready||!playing)return;const t=tracks[current],now=player.getCurrentTime();const elapsed=Math.max(0,now-t.start),total=t.end-t.start;$('elapsed').textContent=format(elapsed);$('progress').style.width=Math.min(100,elapsed/total*100)+'%';$('seek').setAttribute('aria-valuenow',String(Math.min(100,Math.round(elapsed/total*100))));if(now>=t.end-0.5)selectTrack(current+1,true);}
+    function tick(){if(!ready||!playing)return;const now=player.getCurrentTime(),total=player.getDuration();if(!total)return;$('elapsed').textContent=format(now);$('duration').textContent=format(total);$('progress').style.width=Math.min(100,now/total*100)+'%';$('seek').setAttribute('aria-valuenow',String(Math.min(100,Math.round(now/total*100))));}
     $('toggle').addEventListener('click',()=>{if(!ready)return;if(playing)player.pauseVideo();else{if(player.getPlayerState()===YT.PlayerState.ENDED)player.seekTo(tracks[current].start,true);player.playVideo();}});
     $('prev').addEventListener('click',()=>selectTrack(current-1,true));$('next').addEventListener('click',()=>selectTrack(current+1,true));
-    $('seek').addEventListener('click',e=>{if(!ready)return;const r=e.currentTarget.getBoundingClientRect(),ratio=(e.clientX-r.left)/r.width;player.seekTo(tracks[current].start+ratio*(tracks[current].end-tracks[current].start),true);});
+    $('seek').addEventListener('click',e=>{if(!ready)return;const r=e.currentTarget.getBoundingClientRect(),ratio=(e.clientX-r.left)/r.width;player.seekTo(ratio*player.getDuration(),true);});
     renderList();updateMeta();
     const snow=$('snow');for(let i=0;i<34;i++){const f=document.createElement('i');f.className='flake';f.style.left=Math.random()*100+'%';f.style.animationDuration=(9+Math.random()*15)+'s';f.style.animationDelay=(-Math.random()*20)+'s';f.style.opacity=(.18+Math.random()*.5);f.style.transform='scale('+(0.5+Math.random()*1.4)+')';snow.appendChild(f)}
     const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));

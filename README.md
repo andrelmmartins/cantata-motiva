@@ -13,10 +13,10 @@ No final de `index.html`, procure o array `tracks`. Cada faixa tem:
 - `title`: nome da música;
 - `detail`: identificação curta;
 - `videoId`: ID do vídeo do YouTube (o trecho depois de `v=`);
-- `start` e `end`: início e fim do trecho em segundos;
+- `start`: segundo inicial do vídeo;
 - `symbol`: pequeno símbolo decorativo.
 
-As cinco faixas atuais são exemplos demonstrativos de uma cantata pública no YouTube. Substitua pelos vídeos selecionados pela escola antes de divulgar a página.
+As cinco faixas atuais são exemplos temporários de vídeos públicos de cantatas natalinas. Troque os IDs e títulos pelos vídeos selecionados pela escola antes de divulgar a página. A duração é obtida automaticamente do player do YouTube.
 
 ## Recursos
 

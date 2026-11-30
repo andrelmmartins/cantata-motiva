@@ -21,14 +21,14 @@ As cinco faixas atuais são exemplos demonstrativos de uma cantata pública no Y
 ## Recursos
 
 - Player com seleção de faixa, play/pause, anterior/próxima e barra de progresso.
-- Player incorporado em modo de privacidade aprimorada (`youtube-nocookie.com`).
-- Layout responsivo, animações de entrada, parallax visual leve, neve decorativa e profundidade por desfoque/iluminação.
+- Vídeos incorporados pelo YouTube IFrame Player API.
+- Layout responsivo, animações de entrada, neve decorativa, iluminação e profundidade visual por desfoque.
 - Respeita `prefers-reduced-motion`.
 
 ## Referências de direção visual
 
 - [Daydream Player — Awwwards](https://awwwards-homepage-clone.vercel.app/): linguagem de player musical e transições.
-- [Christmas Parallax — Bedimcode](https://github.com/bedimcode/responsive-christmas-website-2): atmosfera natalina, parallax e abordagem mobile-first.
+- [Christmas Parallax — Bedimcode](https://github.com/bedimcode/responsive-christmas-website-2): atmosfera natalina e abordagem mobile-first.
 - [Christmas Wonder](https://aboutstefan.dev/work/christmas-wonder/): narrativa sazonal e experiência imersiva.
 
 © 2026 André Martins.

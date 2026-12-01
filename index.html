@@ -72,12 +72,12 @@
       <div class="player-layout reveal">
         <div class="player-card">
           <div class="video-frame"><span class="frame-corner tl"></span><span class="frame-corner br"></span><div id="player-placeholder" style="position:absolute;inset:0;display:grid;place-items:center;color:#e4d3ad;font:italic 16px var(--serif)">Prepare a sua sessão de Natal ✦</div><div id="youtube-player"></div></div>
-          <div class="player-meta"><div class="now-label">Tocando agora · especial de Natal</div><div class="track-title" id="current-title">O que é o Natal?</div><div class="track-sub" id="current-sub">Cantata Motiva · Música 01</div>
+          <div class="player-meta"><div class="now-label">Tocando agora · especial de Natal</div><div class="track-title" id="current-title">Música 01</div><div class="track-sub" id="current-sub">Coral · Especial de Natal Motiva</div>
             <div class="controls"><button class="control-btn" id="prev" aria-label="Música anterior">↶</button><button class="control-btn main" id="toggle" aria-label="Reproduzir ou pausar">▶</button><button class="control-btn" id="next" aria-label="Próxima música">↷</button></div>
             <div class="timeline"><span id="elapsed">0:00</span><div class="trackbar" id="seek" role="slider" aria-label="Progresso da música" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0"><div class="trackbar-fill" id="progress"></div></div><span id="duration">0:00</span></div>
           </div>
         </div>
-        <aside class="queue"><div class="queue-head"><h3>Lista de músicas</h3><span class="queue-count">05 FAIXAS</span></div><div class="track-list" id="track-list"></div><div class="queue-foot"><strong>Uma pequena observação</strong><br>Seleção demonstrativa com vídeos de Biblinha e Turminha®. As músicas são disponibilizadas gratuitamente pelo projeto original; crédito: Música: Biblinha e Turminha®.</div></aside>
+        <aside class="queue"><div class="queue-head"><h3>Lista de músicas</h3><span class="queue-count">10 FAIXAS</span></div><div class="track-list" id="track-list"></div><div class="queue-foot"><strong>Sobre a seleção</strong><br>Uma seleção de apresentações em coral e solo, preparada com carinho para o Especial de Natal Motiva.</div></aside>
       </div>
     </section>
     <section class="message wrap reveal" id="mensagem"><blockquote>“Que a alegria do Natal ilumine nossos lares e nos lembre de que os melhores presentes são os momentos que compartilhamos.”</blockquote><p>Com carinho, equipe Motiva</p></section>
@@ -85,14 +85,18 @@
   <footer class="wrap"><span class="footer-brand">MOTIVA · NATAL 2026</span><span>Um momento para celebrar juntos.</span><span class="made">Criado por <a href="https://github.com/andrelmmartins" target="_blank" rel="noreferrer">André Martins</a> © 2026</span></footer>
   <script src="https://www.youtube.com/iframe_api"></script>
   <script>
-    // Faixas demonstrativas com trechos de uma cantata pública no YouTube.
-    // Para substituir: atualize videoId, start e end com os links/tempos enviados pela escola.
+    // Playlist enviada pela equipe: títulos provisórios até serem informados.
     const tracks = [
-      {title:'José, Não Tenha Medo!', detail:'Biblinha e Turminha · Cantata infantil', videoId:'MHCAXWQLqqM', start:0, symbol:'✧'},
-      {title:'O Bebê que Pulou de Alegria', detail:'Biblinha e Turminha · Cantata infantil', videoId:'4mHgz07mmSg', start:0, symbol:'❄'},
-      {title:'A Grande Viagem até Belém', detail:'Biblinha e Turminha · Cantata infantil', videoId:'HWrUOOKfN8c', start:0, symbol:'✦'},
-      {title:'Tem Lugar no Meu Coração', detail:'Biblinha e Turminha · Cantata infantil', videoId:'OrXYypBQwJM', start:0, symbol:'✳'},
-      {title:'Jesus Nasceu, Feliz Natal!', detail:'Biblinha e Turminha · Cantata infantil', videoId:'3K7XmlnRTZk', start:0, symbol:'❋'}
+      {title:'Música 01', detail:'Coral · Especial de Natal Motiva', videoId:'RPRDK8OrPv0', start:0, symbol:'✧'},
+      {title:'Música 02', detail:'Coral · Especial de Natal Motiva', videoId:'KkpF5-z9dqk', start:0, symbol:'❄'},
+      {title:'Música 03', detail:'Solo · Especial de Natal Motiva', videoId:'BnFK6-ySDUY', start:0, symbol:'✦'},
+      {title:'Música 04', detail:'Coral · Especial de Natal Motiva', videoId:'ND4xTf2afCs', start:0, symbol:'✳'},
+      {title:'Música 05', detail:'Solo · Especial de Natal Motiva', videoId:'DlKcgOlfWhw', start:0, symbol:'❋'},
+      {title:'Música 06', detail:'Coral · Especial de Natal Motiva', videoId:'-SUKdSTggxQ', start:0, symbol:'✧'},
+      {title:'Música 07', detail:'Coral · Especial de Natal Motiva', videoId:'QsXYUIFuEG8', start:0, symbol:'❄'},
+      {title:'Música 08', detail:'Coral · Especial de Natal Motiva', videoId:'rKnIJp8f_Cc', start:0, symbol:'✦'},
+      {title:'Música 09', detail:'Coral · Especial de Natal Motiva', videoId:'i_3QXsYQG9Y', start:0, symbol:'✳'},
+      {title:'Música 10', detail:'Coral · Especial de Natal Motiva', videoId:'vO5HksIO6Dk', start:0, symbol:'❋'}
     ];
     let current=0, player=null, ready=false, playing=false, ticker=null;
     const $=id=>document.getElementById(id);

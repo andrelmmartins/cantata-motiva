@@ -85,11 +85,11 @@
   <footer class="wrap"><span class="footer-brand">MOTIVA · NATAL 2026</span><span>Um momento para celebrar juntos.</span><span class="made">Criado por <a href="https://instagram.com/andrelmmartins" target="_blank" rel="noopener noreferrer" aria-label="Instagram de André Martins">André Martins</a> © 2026</span></footer>
   <script src="https://www.youtube.com/iframe_api"></script>
   <script>
-    // Playlist enviada pela equipe: títulos provisórios até serem informados.
+    // Playlist enviada pela equipe: os títulos são carregados automaticamente dos metadados públicos do YouTube.
     const tracks = [
       {title:'Música 01', detail:'Coral · Especial de Natal Motiva', videoId:'RPRDK8OrPv0', start:0, symbol:'✧'},
-      {title:'Música 02', detail:'Coral · Especial de Natal Motiva', videoId:'KkpF5-z9dqk', start:0, symbol:'❄'},
-      {title:'Música 03', detail:'Solo · Especial de Natal Motiva', videoId:'BnFK6-ySDUY', start:0, symbol:'✦'},
+      {title:'Oh Vem, Oh Vem Emanuel', detail:'Coral · Especial de Natal Motiva', videoId:'KkpF5-z9dqk', start:0, symbol:'❄'},
+      {title:'Maria e o Anjo', detail:'Solo · Especial de Natal Motiva', videoId:'BnFK6-ySDUY', start:0, symbol:'✦'},
       {title:'Música 04', detail:'Coral · Especial de Natal Motiva', videoId:'ND4xTf2afCs', start:0, symbol:'✳'},
       {title:'Música 05', detail:'Solo · Especial de Natal Motiva', videoId:'DlKcgOlfWhw', start:0, symbol:'❋'},
       {title:'Música 06', detail:'Coral · Especial de Natal Motiva', videoId:'-SUKdSTggxQ', start:0, symbol:'✧'},
@@ -98,6 +98,19 @@
       {title:'Música 09', detail:'Coral · Especial de Natal Motiva', videoId:'i_3QXsYQG9Y', start:0, symbol:'✳'},
       {title:'Música 10', detail:'Coral · Especial de Natal Motiva', videoId:'vO5HksIO6Dk', start:0, symbol:'❋'}
     ];
+    // Busca o título original de cada vídeo no endpoint público oEmbed do YouTube.
+    async function loadYoutubeTitles(){
+      await Promise.all(tracks.map(async track=>{
+        try{
+          const endpoint='https://www.youtube.com/oembed?url='+encodeURIComponent('https://www.youtube.com/watch?v='+track.videoId)+'&format=json';
+          const response=await fetch(endpoint);
+          if(!response.ok) return;
+          const data=await response.json();
+          if(data.title && data.title.trim()) track.title=data.title.trim();
+        }catch(error){ console.info('Não foi possível carregar o título do vídeo:',track.videoId); }
+      }));
+      updateMeta();
+    }
     let current=0, player=null, ready=false, playing=false, ticker=null;
     const $=id=>document.getElementById(id);
     const format=s=>{s=Math.max(0,Math.floor(s||0));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
@@ -110,7 +123,7 @@
     $('toggle').addEventListener('click',()=>{if(!ready)return;if(playing)player.pauseVideo();else{if(player.getPlayerState()===YT.PlayerState.ENDED)player.seekTo(tracks[current].start,true);player.playVideo();}});
     $('prev').addEventListener('click',()=>selectTrack(current-1,true));$('next').addEventListener('click',()=>selectTrack(current+1,true));
     $('seek').addEventListener('click',e=>{if(!ready)return;const r=e.currentTarget.getBoundingClientRect(),ratio=(e.clientX-r.left)/r.width;player.seekTo(ratio*player.getDuration(),true);});
-    renderList();updateMeta();
+    renderList();updateMeta();loadYoutubeTitles();
     const snow=$('snow');for(let i=0;i<34;i++){const f=document.createElement('i');f.className='flake';f.style.left=Math.random()*100+'%';f.style.animationDuration=(9+Math.random()*15)+'s';f.style.animationDelay=(-Math.random()*20)+'s';f.style.opacity=(.18+Math.random()*.5);f.style.transform='scale('+(0.5+Math.random()*1.4)+')';snow.appendChild(f)}
     const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
   </script>

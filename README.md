@@ -6,19 +6,11 @@ Experiência musical natalina para a comunidade escolar Motiva.
 
 Como é um site estático, basta abrir `index.html` no navegador ou publicar o repositório na Vercel com preset **Other** e sem build command.
 
-## Atualizar os vídeos
+## Playlist atual
 
-No final de `index.html`, procure o array `tracks`. Cada faixa tem:
+A playlist contém 10 vídeos enviados pela organização, na ordem recebida. Os títulos estão provisoriamente identificados como “Música 01” a “Música 10”, pois os links foram enviados sem os nomes das músicas. As categorias informadas foram preservadas (coral/solo).
 
-- `title`: nome da música;
-- `detail`: identificação curta;
-- `videoId`: ID do vídeo do YouTube (o trecho depois de `v=`);
-- `start`: segundo inicial do vídeo;
-- `symbol`: pequeno símbolo decorativo.
-
-As cinco faixas atuais são exemplos de vídeos com letra da Cantata de Natal da Biblinha e Turminha®. A página do projeto informa que as músicas são gratuitas para apresentações, aulas, projetos e uso em família, solicitando o crédito **“Música: Biblinha e Turminha®”**. Confira as condições atualizadas com o projeto original antes de qualquer uso público/comercial.
-
-Origem: https://biblinhaeturminha.com.br/cantata-de-natal-infantil-biblinha-e-turminha-2026/
+Para atualizar a playlist, edite o array `tracks` no final de `index.html`. Cada faixa tem `title`, `detail`, `videoId`, `start` e `symbol`.
 
 ## Recursos
 

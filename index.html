@@ -2,130 +2,1115 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="theme-color" content="#102b24" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#fffdf8" />
   <meta name="application-name" content="Natal Motiva" />
-  <meta name="description" content="O Especial de Natal do Colégio Motiva: uma seleção de músicas e cantatas para celebrar em família. Dê o play e viva essa trilha de encantamento." />
+  <meta name="description" content="Cantata Natalina 2026 do Colégio Motiva — O maior presente de Natal. Ouça as 10 músicas, acompanhe as letras e celebre em família." />
   <meta name="robots" content="index,follow,max-image-preview:large" />
   <link rel="canonical" href="https://cantata-motiva.vercel.app/" />
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=4" />
-  <link rel="alternate icon" type="image/svg+xml" href="/favicon.svg?v=4" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=5" />
   <meta property="og:locale" content="pt_BR" />
   <meta property="og:site_name" content="Colégio Motiva" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Natal Motiva 2026 | Uma trilha de encantamento" />
-  <meta property="og:description" content="O Especial de Natal do Colégio Motiva. Ouça as cantatas e celebre a magia do Natal em família." />
+  <meta property="og:title" content="Cantata Natalina 2026 | O maior presente de Natal" />
+  <meta property="og:description" content="Ouça as músicas da Cantata Natalina do Colégio Motiva, acompanhe as letras e celebre a magia do Natal em família." />
   <meta property="og:url" content="https://cantata-motiva.vercel.app/" />
-  <meta property="og:image" content="https://cantata-motiva.vercel.app/og-natal-motiva.jpg?v=4" />
-  <meta property="og:image:secure_url" content="https://cantata-motiva.vercel.app/og-natal-motiva.jpg?v=4" />
+  <meta property="og:image" content="https://cantata-motiva.vercel.app/og-natal-motiva.jpg?v=5" />
+  <meta property="og:image:secure_url" content="https://cantata-motiva.vercel.app/og-natal-motiva.jpg?v=5" />
   <meta property="og:image:type" content="image/jpeg" />
-  <meta property="og:image:width" content="600" />
-  <meta property="og:image:height" content="315" />
-  <meta property="og:image:alt" content="Árvore de Natal iluminada em tons de verde e dourado para o Especial de Natal Motiva 2026" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Cantata Natalina 2026 — O maior presente de Natal, com desenho infantil do presépio" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Natal Motiva 2026 | Uma trilha de encantamento" />
-  <meta name="twitter:description" content="O Especial de Natal do Colégio Motiva. Ouça as cantatas e celebre a magia do Natal em família." />
-  <meta name="twitter:image" content="https://cantata-motiva.vercel.app/og-natal-motiva.jpg?v=4" />
-  <title>Natal Motiva 2026 | Uma trilha de encantamento</title>
+  <meta name="twitter:title" content="Cantata Natalina 2026 | O maior presente de Natal" />
+  <meta name="twitter:description" content="Ouça as músicas da Cantata Natalina do Colégio Motiva e celebre o Natal em família." />
+  <meta name="twitter:image" content="https://cantata-motiva.vercel.app/og-natal-motiva.jpg?v=5" />
+  <title>Cantata Natalina 2026 | O maior presente de Natal · Colégio Motiva</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
   <style>
-    :root{--pine:#102b24;--pine2:#173a30;--pine3:#21483a;--cream:#f5f0e5;--muted:#c5c9b9;--gold:#d7b779;--red:#a84c43;--line:rgba(230,218,185,.17);--serif:'Playfair Display',Georgia,serif;--sans:'DM Sans',sans-serif}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--pine);color:var(--cream);font-family:var(--sans);overflow-x:hidden}button{font:inherit}a{color:inherit;text-decoration:none}::selection{background:var(--gold);color:var(--pine)}
-    .ambient{position:fixed;inset:0;pointer-events:none;z-index:-2;overflow:hidden;background:radial-gradient(ellipse at 78% 12%,rgba(177,135,76,.15),transparent 32%),radial-gradient(ellipse at 4% 65%,rgba(57,106,78,.26),transparent 34%),linear-gradient(135deg,#0c241e,#15372d 55%,#102b24)}
-    .glow{position:absolute;border-radius:50%;filter:blur(75px);opacity:.25;animation:drift 18s ease-in-out infinite alternate}.glow.one{width:340px;height:340px;background:#b58b50;top:8%;right:-130px}.glow.two{width:420px;height:420px;background:#386a4d;bottom:2%;left:-210px;animation-delay:-7s}
-    .grain{position:fixed;inset:0;pointer-events:none;z-index:5;opacity:.055;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E")}
-    .snow{position:fixed;inset:0;pointer-events:none;z-index:4;overflow:hidden}.flake{position:absolute;top:-12px;width:3px;height:3px;border-radius:50%;background:#fff5dc;opacity:.6;animation:fall linear infinite}
-    .wrap{width:min(1160px,calc(100% - 56px));margin:auto}.topbar{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:relative;z-index:2}.brand{display:flex;align-items:center;gap:12px;letter-spacing:.16em;font-size:11px;font-weight:700}.brand-logo{display:block;width:112px;height:auto;max-height:42px;object-fit:contain;object-position:left center;filter:brightness(0) invert(1)}.brand-label{padding-left:12px;border-left:1px solid var(--line);color:var(--gold);font-size:9px;letter-spacing:.18em}.top-note{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
-    .hero{min-height:660px;display:grid;grid-template-columns:1fr .88fr;align-items:center;gap:50px;padding:72px 0 90px;position:relative}.hero-copy{position:relative;z-index:1}.eyebrow{display:flex;align-items:center;gap:12px;color:var(--gold);font-size:10px;letter-spacing:.26em;text-transform:uppercase;font-weight:700}.eyebrow:before{content:"";width:32px;height:1px;background:var(--gold)}h1{font:500 clamp(54px,7.2vw,96px)/.99 var(--serif);letter-spacing:-.055em;margin:27px 0 24px;max-width:650px}h1 em{font-weight:500;color:var(--gold)}.hero-copy p{color:#d0d3c8;font-size:15px;line-height:1.85;max-width:440px;margin:0}.hero-actions{display:flex;align-items:center;gap:22px;margin-top:34px}.primary{border:0;background:var(--gold);color:#172b22;padding:15px 22px;border-radius:999px;font-weight:700;font-size:12px;display:inline-flex;align-items:center;gap:12px;cursor:pointer;transition:transform .3s,box-shadow .3s}.primary:hover{transform:translateY(-3px);box-shadow:0 12px 35px #d7b77933}.play-icon{width:24px;height:24px;border-radius:50%;background:#18372c;color:var(--gold);display:grid;place-items:center;font-size:9px}.quiet-link{font-size:11px;color:var(--muted);letter-spacing:.05em}.hero-art{height:480px;position:relative;display:grid;place-items:center}.hero-image{position:relative;width:min(340px,82%);height:420px;object-fit:cover;object-position:center;border-radius:170px 170px 24px 24px;border:1px solid #e5ca8c88;box-shadow:0 28px 70px #0007;filter:saturate(.82) contrast(1.04);z-index:1}.hero-image:after{content:""}.ornament{position:absolute;z-index:2;color:var(--gold);font-size:30px;text-shadow:0 0 20px #e6c98c66}.ornament.a{top:40px;right:10%}.ornament.b{bottom:55px;left:4%;font-size:22px}.float-decoration{position:absolute;z-index:2;pointer-events:none;color:#e5c98e;text-shadow:0 0 18px #e5c98e88;animation:ornamentFloat 7s ease-in-out infinite}.float-decoration.c{top:14%;left:3%;font-size:18px;animation-delay:-2s}.float-decoration.d{right:1%;bottom:23%;font-size:24px;animation-delay:-4s}.float-decoration.e{top:24%;right:3%;font-size:13px;animation-delay:-1s}.art-caption{position:absolute;bottom:10px;right:5%;font:italic 13px var(--serif);color:#d9c79f}
-    .intro-strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:19px 0;display:flex;justify-content:space-between;gap:20px;color:#b9c1b3;font-size:10px;letter-spacing:.16em;text-transform:uppercase}.intro-strip span:last-child{color:var(--gold)}
-    .music-section{padding:105px 0 120px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:38px}.section-kicker{font-size:10px;letter-spacing:.25em;text-transform:uppercase;color:var(--gold)}h2{font:500 clamp(38px,5vw,58px)/1.05 var(--serif);letter-spacing:-.04em;margin:14px 0 0}.section-desc{font-size:13px;line-height:1.7;color:#bfc7bb;max-width:330px}
-    .player-layout{display:grid;grid-template-columns:1.18fr .82fr;gap:24px;align-items:stretch}.player-card{background:linear-gradient(145deg,rgba(245,240,229,.09),rgba(245,240,229,.025));border:1px solid var(--line);border-radius:28px;padding:18px;box-shadow:0 30px 80px #06181155;backdrop-filter:blur(18px)}.video-frame{aspect-ratio:1/1;width:100%;position:relative;border-radius:21px;overflow:hidden;background:radial-gradient(circle at 50% 40%,#49654a,#142d25 68%);isolation:isolate}.video-frame:before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;border:1px solid #d7b77955;border-radius:21px;box-shadow:inset 0 0 0 8px #102b2480,inset 0 0 45px #0008}.video-frame:after{content:"✦";position:absolute;z-index:2;top:15px;right:19px;color:#e3c78d;font-size:20px;text-shadow:0 0 20px #f5dba2;pointer-events:none}.video-frame iframe{width:100%;height:100%;border:0;position:absolute;inset:0}.frame-corner{position:absolute;z-index:2;width:24px;height:24px;border-color:#e1c58d;border-style:solid;pointer-events:none}.frame-corner.tl{top:13px;left:13px;border-width:1px 0 0 1px;border-radius:8px 0 0}.frame-corner.br{bottom:13px;right:13px;border-width:0 1px 1px 0;border-radius:0 0 8px}
-    .player-meta{padding:19px 5px 3px}.now-label{color:var(--gold);font-size:9px;letter-spacing:.2em;text-transform:uppercase}.track-title{font:500 25px var(--serif);margin:7px 0 4px}.track-sub{font-size:11px;color:#b8c2b5}.controls{display:flex;align-items:center;gap:16px;margin-top:22px}.control-btn{border:1px solid #d7b77955;background:#ffffff08;color:var(--cream);width:38px;height:38px;border-radius:50%;display:grid;place-items:center;cursor:pointer;transition:.25s}.control-btn:hover{background:#d7b779;color:#18352a;transform:scale(1.06)}.control-btn.main{width:48px;height:48px;background:var(--gold);color:#18352a;border:0;font-size:15px}.timeline{display:flex;align-items:center;gap:10px;margin-top:18px;color:#aeb9ad;font-size:10px;font-variant-numeric:tabular-nums}.trackbar{height:3px;background:#ffffff20;border-radius:9px;flex:1;overflow:hidden;cursor:pointer}.trackbar-fill{height:100%;width:0;background:var(--gold);border-radius:9px;transition:width .2s linear}
-    .queue{background:rgba(7,25,19,.32);border:1px solid var(--line);border-radius:28px;padding:25px;display:flex;flex-direction:column;min-height:100%}.queue-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}.queue-head h3{font:500 23px var(--serif);margin:0}.queue-count{font-size:10px;color:var(--gold);letter-spacing:.14em}.track-list{display:flex;flex-direction:column;gap:7px}.track{display:grid;grid-template-columns:42px 1fr 25px;gap:13px;align-items:center;padding:11px;border-radius:14px;border:1px solid transparent;cursor:pointer;transition:.25s;text-align:left;background:transparent;color:inherit;width:100%}.track:hover{background:#ffffff08}.track.active{background:rgba(215,183,121,.1);border-color:#d7b77940}.track-thumb{width:42px;height:42px;border-radius:11px;display:grid;place-items:center;background:linear-gradient(145deg,#9a5948,#4b352a);color:#f0d5a0;font:18px var(--serif)}.track:nth-child(2) .track-thumb{background:linear-gradient(145deg,#536e50,#253c2e)}.track:nth-child(3) .track-thumb{background:linear-gradient(145deg,#6e5b77,#332b46)}.track:nth-child(4) .track-thumb{background:linear-gradient(145deg,#9a7b4a,#4c3828)}.track:nth-child(5) .track-thumb{background:linear-gradient(145deg,#526f82,#273b48)}.track-name{display:block;font-size:12px;font-weight:600;line-height:1.35}.track-detail{display:block;font-size:10px;color:#aeb9ad;margin-top:4px}.track-number{font-size:10px;color:#aab5a9;text-align:right}.queue-foot{margin-top:auto;padding-top:20px;border-top:1px solid var(--line);font-size:10px;line-height:1.7;color:#aeb9ad}.queue-foot strong{color:var(--gold);font-weight:500}
-    .message{padding:80px 0 100px;text-align:center;position:relative}.message:before{content:"";display:block;width:1px;height:50px;background:linear-gradient(var(--gold),transparent);margin:0 auto 27px}.message blockquote{font:italic 31px/1.4 var(--serif);max-width:720px;margin:0 auto;color:#eadfc9}.message p{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-top:22px}
-    footer{border-top:1px solid var(--line);padding:25px 0 30px;display:flex;align-items:center;justify-content:space-between;gap:20px;color:#9eac9f;font-size:10px}.footer-brand{letter-spacing:.18em;color:#d4c7a7}.made{color:#aeb9ad}.made a{color:var(--gold)}
-    .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}.reveal.visible{opacity:1;transform:translateY(0)}
-    @keyframes fall{to{transform:translate3d(35px,110vh,0);opacity:.05}}@keyframes ornamentFloat{0%,100%{transform:translate3d(0,0,0) rotate(-8deg);opacity:.65}50%{transform:translate3d(8px,-18px,0) rotate(10deg);opacity:1}}@keyframes float{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-16px) rotate(2deg)}}@keyframes drift{to{transform:translate(50px,-35px) scale(1.12)}}
-    @media(max-width:850px){.hero{grid-template-columns:1fr .75fr;gap:15px;min-height:580px}.hero-art{height:390px}.hero-image{width:260px;height:340px}.player-layout{grid-template-columns:1fr}.queue{min-height:auto}.track-list{display:grid;grid-template-columns:1fr 1fr}.queue-foot{margin-top:22px}}
-    @media(max-width:600px){.wrap{width:min(100% - 36px,500px)}.topbar{height:68px}.top-note{font-size:8px;letter-spacing:.12em}.hero{display:flex;flex-direction:column;align-items:stretch;padding:60px 0 55px;gap:5px;min-height:auto}.hero-copy{order:1}h1{font-size:clamp(55px,15vw,78px);margin:21px 0}.hero-copy p{font-size:13px}.hero-actions{margin-top:25px}.hero-art{order:0;height:280px;margin-bottom:25px}.hero-image{width:224px;height:270px;border-radius:120px 120px 18px 18px}.ornament.a{top:0;right:13%}.ornament.b{bottom:18px;left:10%}.art-caption{bottom:0;right:8%}.intro-strip{font-size:8px;letter-spacing:.1em;flex-wrap:wrap}.music-section{padding:72px 0 80px}.section-head{display:block;margin-bottom:25px}.section-desc{margin-top:15px}.player-card{padding:10px;border-radius:22px}.video-frame{border-radius:16px}.video-frame:before{border-radius:16px;box-shadow:inset 0 0 0 5px #102b2480,inset 0 0 30px #0008}.track-title{font-size:22px}.queue{padding:19px;border-radius:22px}.track-list{grid-template-columns:1fr}.message{padding:55px 0 70px}.message blockquote{font-size:24px}footer{align-items:flex-start;flex-direction:column;gap:9px}.player-meta{padding:15px 4px 5px}}
-    @media(max-width:600px){.brand-logo{width:88px;max-height:34px}.brand-label{font-size:7px;padding-left:8px;letter-spacing:.1em}.float-decoration.c{left:0}.float-decoration.d{right:0}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+    :root{
+      --paper:#fffdf8; --paper2:#faf5ea; --cream:#f3ead6;
+      --pine:#102b24; --pine2:#21483a; --ink:#2e3b35; --muted:#6c7a72;
+      --gold:#a8823f; --gold2:#9c7a3c; --gold-soft:#d8bf8a; --gold-line:rgba(168,130,63,.38);
+      --red:#9c3a31; --green:#24533f; --purple:#6e5288; --amber:#b98a3a; --navy:#24406a;
+      --serif:'Playfair Display',Gelasio,Georgia,serif;
+      --caps:'Cormorant Garamond','Cormorant',Cardo,Georgia,serif;
+      --sans:'DM Sans',system-ui,sans-serif;
+      --sheet-w:min(680px,100%);
+      --safe-b:env(safe-area-inset-bottom,0px);
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+    html.sheet-open,html.sheet-open body{overflow:hidden}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+    button{font:inherit;color:inherit}
+    a{color:inherit}
+    img{max-width:100%;display:block}
+    ::selection{background:var(--gold-soft);color:var(--pine)}
+    .visually-hidden{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+    :focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
+
+    /* ---------- Ornamentos ---------- */
+    .bg-ornaments{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+    .orn{position:absolute;color:var(--gold);opacity:.75}
+    .orn svg{display:block;width:100%;height:100%}
+    .orn.spark{animation:twinkle 5s ease-in-out infinite}
+    .orn.flake{color:var(--gold-soft);opacity:.7;animation:spin 40s linear infinite}
+    .divider{display:flex;align-items:center;justify-content:center;gap:12px;color:var(--gold)}
+    .divider:before,.divider:after{content:"";height:1px;flex:0 1 110px;background:linear-gradient(90deg,transparent,var(--gold-line))}
+    .divider:after{background:linear-gradient(270deg,transparent,var(--gold-line))}
+    .divider svg{width:12px;height:12px}
+    .eyebrow{display:inline-flex;align-items:center;gap:14px;color:var(--gold2);font:700 11px/1 var(--sans);letter-spacing:.32em;text-transform:uppercase}
+    .eyebrow.lined:before,.eyebrow.lined:after{content:"";width:34px;height:1px;background:var(--gold)}
+    .eyebrow.left:before{content:"";width:34px;height:1px;background:var(--gold)}
+    .kicker{font:700 12px/1.3 var(--sans);letter-spacing:.3em;text-transform:uppercase;color:var(--pine2)}
+
+    /* ---------- Topo ---------- */
+    .wrap{width:min(1120px,calc(100% - 48px));margin:auto;position:relative}
+    .topbar{height:84px;display:flex;align-items:center;justify-content:space-between;gap:16px;position:relative;z-index:2}
+    .brand{display:flex;align-items:center;gap:14px;text-decoration:none}
+    .brand img{width:118px;height:auto}
+    .brand span{padding-left:14px;border-left:1px solid var(--gold-line);color:var(--gold2);font:700 9px/1.2 var(--sans);letter-spacing:.24em;text-transform:uppercase}
+    .top-cta{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--gold-line);border-radius:999px;padding:10px 16px;color:var(--pine);font:600 12px var(--sans);text-decoration:none;background:#fff8;transition:.25s}
+    .top-cta:hover{background:var(--pine);color:var(--paper);border-color:var(--pine)}
+    .top-cta svg{width:12px;height:12px}
+
+    /* ---------- Hero (capa do livreto) ---------- */
+    .hero{position:relative;text-align:center;padding:34px 0 70px;isolation:isolate}
+    .hero-inner{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center}
+    .hero .kicker{margin-top:22px}
+    h1{font:400 clamp(52px,8.4vw,104px)/.9 var(--serif);letter-spacing:-.035em;color:var(--pine);margin:22px 0 0}
+    h1 em{display:block;font-style:italic;color:var(--gold);font-size:1.22em;line-height:1.02;letter-spacing:-.03em}
+    .drawing{position:relative;width:min(560px,92%);margin:30px auto 0}
+    .drawing img{width:100%;height:auto;animation:sway 8s ease-in-out infinite;transform-origin:50% 100%}
+    .tagline{margin-top:26px;font:italic 400 clamp(20px,2.4vw,25px) var(--serif);color:var(--gold2);display:flex;align-items:center;gap:14px}
+    .tagline svg{width:13px;height:13px;color:var(--gold)}
+    .hero .divider{margin-top:16px;width:min(520px,90%)}
+    .hero .divider:before,.hero .divider:after{flex:1}
+    .hero-foot{margin-top:14px;font:700 11px var(--sans);letter-spacing:.32em;text-transform:uppercase;color:var(--pine2)}
+    .primary{margin-top:34px;display:inline-flex;align-items:center;gap:14px;border:0;cursor:pointer;background:var(--pine);color:#f6ecd6;padding:15px 24px 15px 16px;border-radius:999px;font:700 13px var(--sans);letter-spacing:.04em;text-decoration:none;box-shadow:0 14px 34px rgba(16,43,36,.22);transition:transform .3s,box-shadow .3s}
+    .primary:hover{transform:translateY(-3px);box-shadow:0 18px 40px rgba(16,43,36,.28)}
+    .primary .pi{width:30px;height:30px;border-radius:50%;background:var(--gold);color:var(--pine);display:grid;place-items:center}
+    .primary .pi svg{width:11px;height:11px;margin-left:2px}
+
+    /* ---------- Intro (página 2) ---------- */
+    .intro{position:relative;padding:90px 0;border-top:1px solid var(--gold-line);background:linear-gradient(180deg,var(--paper2),var(--paper) 70%)}
+    .intro-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center;position:relative;z-index:1}
+    h2{font:400 clamp(42px,5.6vw,68px)/1 var(--serif);letter-spacing:-.03em;color:var(--pine);margin:22px 0 0}
+    h2 em{display:block;font-style:italic;color:var(--gold)}
+    .intro .divider{justify-content:flex-start;margin:28px 0 24px;max-width:300px}
+    .intro .divider:before{flex:1}
+    .intro p{font-size:16px;line-height:1.85;max-width:460px;margin:0;color:var(--ink)}
+    /* selo verde com cantos recortados */
+    .seal{--r:18px;position:relative;padding:38px 34px 34px;text-align:center;color:#f3e6c6;isolation:isolate}
+    .seal,.seal:before,.seal:after{-webkit-mask:var(--scallop);mask:var(--scallop);-webkit-mask-size:51% 51%;mask-size:51% 51%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat}
+    .seal{--scallop:radial-gradient(circle var(--r) at 0 0,#0000 98%,#000) top left,radial-gradient(circle var(--r) at 100% 0,#0000 98%,#000) top right,radial-gradient(circle var(--r) at 0 100%,#0000 98%,#000) bottom left,radial-gradient(circle var(--r) at 100% 100%,#0000 98%,#000) bottom right;background:linear-gradient(160deg,#1a3d32,#0f2a22)}
+    .seal:before,.seal:after{content:"";position:absolute;z-index:-1}
+    .seal:before{inset:7px;background:var(--gold)}
+    .seal:after{inset:8px;background:linear-gradient(160deg,#1a3d32,#0f2a22)}
+    .seal-title{font:italic 400 clamp(24px,2.8vw,30px)/1.2 var(--serif);color:#e2c58d}
+    .seal .divider{margin:14px auto;color:#e2c58d}
+    .seal .divider:before,.seal .divider:after{flex:0 1 90px;background:linear-gradient(90deg,transparent,#e2c58d88)}
+    .seal .divider:after{background:linear-gradient(270deg,transparent,#e2c58d88)}
+    .seal-sub{font:700 10px/1.6 var(--sans);letter-spacing:.26em;text-transform:uppercase;color:#e9dcbd}
+    .seal .spk{position:absolute;color:#e2c58d;width:18px;height:18px;top:50%;transform:translateY(-50%)}
+    .seal .spk.l{left:24px}.seal .spk.r{right:24px}
+
+    /* ---------- Lista de músicas (página 3) ---------- */
+    .music{position:relative;padding:90px 0 110px;scroll-margin-top:10px}
+    .card{position:relative;max-width:820px;margin:auto;background:#fff;border:1px solid var(--gold-line);border-radius:6px;padding:56px clamp(18px,5vw,64px) 40px;box-shadow:0 30px 70px rgba(62,48,20,.08);isolation:isolate}
+    .card:before{content:"";position:absolute;inset:9px;border:1px solid rgba(168,130,63,.22);border-radius:3px;pointer-events:none}
+    .card-corner{position:absolute;width:44px;height:44px;color:var(--gold);pointer-events:none}
+    .card-corner.tl{top:4px;left:4px}.card-corner.tr{top:4px;right:4px;transform:scaleX(-1)}
+    .card-corner.bl{bottom:4px;left:4px;transform:scaleY(-1)}.card-corner.br{bottom:4px;right:4px;transform:scale(-1,-1)}
+    .card-head{text-align:center}
+    .card-head .caps{font:600 clamp(14px,1.8vw,18px)/1.2 var(--caps);letter-spacing:.26em;text-transform:uppercase;color:var(--pine2)}
+    .card-head .caps.gold{color:var(--gold2);font-size:clamp(13px,1.6vw,16px);margin-top:8px;display:flex;align-items:center;justify-content:center;gap:12px}
+    .card-head .caps.gold:before,.card-head .caps.gold:after{content:"";width:36px;height:1px;background:var(--gold)}
+    .card-head h2{font-weight:500;font-size:clamp(44px,7vw,74px);margin:10px 0 0}
+    .tag{--r:9px;display:inline-flex;align-items:center;gap:12px;margin-top:16px;padding:9px 26px;position:relative;font:700 12px var(--caps);letter-spacing:.34em;color:var(--gold2);text-transform:uppercase;isolation:isolate}
+    .tag,.tag:before,.tag:after{--scallop:radial-gradient(circle var(--r) at 0 0,#0000 98%,#000) top left,radial-gradient(circle var(--r) at 100% 0,#0000 98%,#000) top right,radial-gradient(circle var(--r) at 0 100%,#0000 98%,#000) bottom left,radial-gradient(circle var(--r) at 100% 100%,#0000 98%,#000) bottom right;-webkit-mask:var(--scallop);mask:var(--scallop);-webkit-mask-size:51% 51%;mask-size:51% 51%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat}
+    .tag{background:var(--gold)}
+    .tag:after{content:"";position:absolute;inset:1.5px;background:#fff;z-index:-1}
+    .tag svg{width:10px;height:10px;color:var(--gold)}
+    .songs{list-style:none;margin:34px 0 0;padding:0}
+    .song{width:100%;display:grid;grid-template-columns:46px 44px 1fr 40px;align-items:center;gap:0 14px;padding:12px 6px;border:0;background:transparent;text-align:left;cursor:pointer;position:relative;border-radius:10px;transition:background .25s}
+    .song:after{content:"";position:absolute;left:62px;right:4px;bottom:0;height:1px;background:linear-gradient(90deg,var(--gold-line),rgba(168,130,63,.12))}
+    .songs li:last-child .song:after{display:none}
+    .song:hover{background:var(--paper2)}
+    .song.is-current{background:linear-gradient(90deg,rgba(216,191,138,.22),rgba(216,191,138,.05))}
+    .tile{width:46px;height:46px;border-radius:9px;display:grid;place-items:center;color:#fff;position:relative;box-shadow:0 0 0 1.5px #d4b475,0 0 0 3px #fff,0 4px 10px rgba(0,0,0,.12)}
+    .tile svg{width:24px;height:24px}
+    .tile.red{background:radial-gradient(circle at 35% 30%,#c4574a,#7d2a23)}
+    .tile.green{background:radial-gradient(circle at 35% 30%,#3a7457,#163a2c)}
+    .tile.purple{background:radial-gradient(circle at 35% 30%,#9479b0,#55406f)}
+    .tile.amber{background:radial-gradient(circle at 35% 30%,#d8ad5c,#9a6d26)}
+    .tile.navy{background:radial-gradient(circle at 35% 30%,#3f5f8f,#1b2f50)}
+    .num{font:500 24px var(--serif);color:var(--gold);text-align:center;border-right:1px solid var(--gold-line);line-height:1.6}
+    .song-text{min-width:0}
+    .song-title{display:block;font:600 16px/1.3 var(--sans);color:var(--pine)}
+    .song-detail{display:block;font:500 12.5px/1.4 var(--sans);color:var(--muted);margin-top:3px}
+    .song-play{width:36px;height:36px;border-radius:50%;border:1px solid var(--gold-line);display:grid;place-items:center;color:var(--pine);transition:.25s;justify-self:end}
+    .song-play svg{width:11px;height:11px;margin-left:2px}
+    .song:hover .song-play,.song.is-current .song-play{background:var(--pine);border-color:var(--pine);color:var(--gold-soft)}
+    .eq{display:none;gap:2px;align-items:flex-end;height:12px}
+    .eq i{width:2.5px;background:currentColor;border-radius:2px;animation:eq 1s ease-in-out infinite}
+    .eq i:nth-child(2){animation-delay:-.35s}.eq i:nth-child(3){animation-delay:-.7s}
+    .song.is-playing .song-play svg{display:none}.song.is-playing .eq{display:flex}
+    .card-foot{text-align:center;margin-top:26px;font:italic 15px var(--serif);color:var(--gold2)}
+    .swoosh{position:absolute;pointer-events:none;color:var(--gold);opacity:.55;z-index:-1}
+    .swoosh.right{right:-150px;top:120px;width:150px}
+    .swoosh.left{left:-150px;bottom:40px;width:140px;transform:scaleX(-1)}
+
+    /* ---------- Mensagem final (página 14) ---------- */
+    .message{position:relative;padding:40px 0 90px;text-align:center}
+    .message .mini-title{font:600 15px/1.25 var(--caps);letter-spacing:.3em;text-transform:uppercase;color:var(--pine2)}
+    .message .mini-title b{display:block;font:500 30px/1.3 var(--caps);letter-spacing:.2em;color:var(--gold2)}
+    blockquote{margin:30px auto 0;max-width:760px;font:italic 400 clamp(26px,3.6vw,40px)/1.35 var(--serif);color:var(--pine);letter-spacing:-.01em}
+    .message .drawing{width:min(260px,60%);margin-top:28px}
+    .message .divider{margin-top:18px}
+    .message .sign{margin-top:14px;font:700 12px var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--gold2)}
+    footer{border-top:1px solid var(--gold-line);padding:24px 0 calc(28px + var(--safe-b));display:flex;align-items:center;justify-content:space-between;gap:16px;font-size:12px;color:var(--muted)}
+    footer b{color:var(--gold2);letter-spacing:.14em}
+    footer a{color:var(--pine);font-weight:600;text-decoration:none;border-bottom:1px solid var(--gold-line)}
+    body.has-mini footer{padding-bottom:calc(104px + var(--safe-b))}
+
+    /* ---------- Bottom sheet (player) ---------- */
+    .backdrop{position:fixed;inset:0;background:rgba(16,43,36,.42);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);opacity:0;pointer-events:none;transition:opacity .35s;z-index:40}
+    .backdrop.show{opacity:1;pointer-events:auto}
+    .sheet{position:fixed;left:50%;bottom:0;width:var(--sheet-w);max-height:min(94dvh,960px);height:auto;transform:translate(-50%,105%);transition:transform .45s cubic-bezier(.2,.8,.2,1);z-index:50;background:var(--paper);border-radius:26px 26px 0 0;box-shadow:0 -20px 60px rgba(16,43,36,.25);display:flex;flex-direction:column;visibility:hidden;outline:none}
+    .sheet.open{transform:translate(-50%,0);visibility:visible}
+    .sheet.dragging{transition:none}
+    .sheet:before{content:"";position:absolute;inset:7px 7px 0;border:1px solid rgba(168,130,63,.25);border-bottom:0;border-radius:20px 20px 0 0;pointer-events:none}
+    .sheet-top{flex:none;padding:10px 18px 8px;touch-action:none;cursor:grab;position:relative}
+    .grip{width:44px;height:5px;border-radius:9px;background:#d9cdb3;margin:2px auto 10px}
+    .sheet-bar{display:flex;align-items:center;justify-content:space-between;gap:10px}
+    .sheet-count{font:700 10px var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--gold2)}
+    .icon-btn{width:38px;height:38px;border-radius:50%;border:1px solid var(--gold-line);background:#fff;display:grid;place-items:center;cursor:pointer;color:var(--pine);transition:.2s;flex:none}
+    .icon-btn:hover{background:var(--pine);color:var(--paper);border-color:var(--pine)}
+    .icon-btn svg{width:16px;height:16px}
+    .sheet-body{flex:1;overflow-y:auto;overscroll-behavior:contain;padding:4px 20px calc(24px + var(--safe-b));-webkit-overflow-scrolling:touch}
+    .video{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:radial-gradient(circle at 50% 40%,#21483a,#0d241e);box-shadow:0 0 0 1px var(--gold-soft),0 14px 34px rgba(16,43,36,.2)}
+    .video iframe,.video #yt-player{position:absolute;inset:0;width:100%;height:100%;border:0}
+    .video-msg{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:20px;color:#efe1bf;font:italic 17px var(--serif);background:radial-gradient(circle at 50% 40%,#21483a,#0d241e);z-index:2}
+    .video-msg[hidden]{display:none}
+    .video-msg a{display:inline-block;margin-top:12px;font:700 12px var(--sans);font-style:normal;letter-spacing:.08em;color:var(--pine);background:var(--gold-soft);padding:10px 16px;border-radius:999px;text-decoration:none}
+    .now{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:center;margin-top:20px}
+    .now .tile{width:52px;height:52px}
+    .now .tile svg{width:26px;height:26px}
+    .now-title{font:500 clamp(24px,5vw,30px)/1.1 var(--serif);color:var(--pine);margin:0;letter-spacing:-.01em}
+    .now-detail{font:500 13px/1.4 var(--sans);color:var(--muted);margin-top:5px}
+    .progress{display:flex;align-items:center;gap:12px;margin-top:20px;font:500 11px var(--sans);color:var(--muted);font-variant-numeric:tabular-nums}
+    .bar{flex:1;height:22px;display:flex;align-items:center;cursor:pointer;touch-action:none}
+    .bar-track{position:relative;height:4px;width:100%;background:#eadfca;border-radius:9px}
+    .bar-fill{position:absolute;left:0;top:0;bottom:0;width:0;background:linear-gradient(90deg,var(--gold),#c9a35c);border-radius:9px}
+    .bar-knob{position:absolute;top:50%;left:0;width:13px;height:13px;margin:-6.5px 0 0 -6.5px;border-radius:50%;background:var(--pine);box-shadow:0 0 0 3px var(--paper),0 0 0 4px var(--gold-soft)}
+    .controls{display:flex;align-items:center;justify-content:center;gap:26px;margin-top:10px}
+    .ctrl{border:0;background:transparent;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;cursor:pointer;color:var(--pine);transition:.2s}
+    .ctrl:hover{background:var(--paper2)}
+    .ctrl svg{width:22px;height:22px}
+    .ctrl.main{width:66px;height:66px;background:var(--pine);color:var(--gold-soft);box-shadow:0 10px 26px rgba(16,43,36,.28)}
+    .ctrl.main:hover{background:var(--pine2)}
+    .ctrl.main svg{width:24px;height:24px}
+    .ctrl:disabled{opacity:.3;cursor:default;background:transparent}
+    .tabs{display:flex;gap:6px;margin-top:22px;padding:5px;background:var(--paper2);border:1px solid rgba(168,130,63,.22);border-radius:999px}
+    .tab{flex:1;border:0;background:transparent;padding:10px 12px;border-radius:999px;cursor:pointer;font:700 12px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;justify-content:center;gap:8px;transition:.2s}
+    .tab svg{width:14px;height:14px}
+    .tab[aria-selected="true"]{background:#fff;color:var(--pine);box-shadow:0 2px 8px rgba(62,48,20,.1)}
+    .panel{margin-top:18px}
+    .panel[hidden]{display:none}
+    .lyrics{white-space:pre-line;text-align:center;font:400 16px/1.75 var(--sans);color:var(--ink);padding:10px 4px 6px}
+    .lyrics-head{text-align:center;color:var(--gold);margin-top:4px}
+    .queue{list-style:none;margin:0;padding:0}
+    .queue .song{grid-template-columns:40px 34px 1fr 30px;padding:9px 4px;gap:0 12px}
+    .queue .song:after{left:52px}
+    .queue .tile{width:40px;height:40px;border-radius:8px}
+    .queue .tile svg{width:20px;height:20px}
+    .queue .num{font-size:19px}
+    .queue .song-title{font-size:14.5px}
+    .queue .song-detail{font-size:11.5px}
+    .queue .song-play{width:28px;height:28px;border:0}
+
+    /* ---------- Mini player ---------- */
+    .mini{position:fixed;left:50%;bottom:calc(12px + var(--safe-b));width:min(560px,calc(100% - 20px));transform:translate(-50%,140%);transition:transform .4s cubic-bezier(.2,.8,.2,1);z-index:30;background:var(--pine);color:#f3e6c6;border-radius:18px;padding:8px 8px 8px 8px;display:flex;align-items:center;gap:12px;box-shadow:0 18px 40px rgba(16,43,36,.35)}
+    .mini{visibility:hidden;transition:transform .4s cubic-bezier(.2,.8,.2,1),visibility 0s .4s}
+    .mini.show{transform:translate(-50%,0);visibility:visible;transition:transform .4s cubic-bezier(.2,.8,.2,1),visibility 0s}
+    .mini-open{flex:1;min-width:0;display:flex;align-items:center;gap:12px;border:0;background:transparent;cursor:pointer;text-align:left;padding:0;color:inherit}
+    .mini .tile{width:44px;height:44px;box-shadow:0 0 0 1.5px #d4b475}
+    .mini .tile svg{width:22px;height:22px}
+    .mini-text{min-width:0}
+    .mini-title{display:block;font:600 14px/1.25 var(--sans);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .mini-detail{display:block;font:500 11.5px var(--sans);color:#c9c3a8;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:2px}
+    .mini-btn{width:40px;height:40px;border-radius:50%;border:0;background:transparent;color:#f3e6c6;display:grid;place-items:center;cursor:pointer;flex:none}
+    .mini-btn:hover{background:#ffffff14}
+    .mini-btn.main{background:var(--gold-soft);color:var(--pine)}
+    .mini-btn svg{width:18px;height:18px}
+    .mini-progress{position:absolute;left:18px;right:18px;bottom:3px;height:2px;border-radius:2px;background:#ffffff1f;overflow:hidden}
+    .mini-progress i{display:block;height:100%;width:0;background:var(--gold-soft)}
+
+    /* ---------- Animações ---------- */
+    .reveal{opacity:0;transform:translateY(22px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+    .reveal.visible{opacity:1;transform:none}
+    @keyframes twinkle{0%,100%{opacity:.35;transform:scale(.8) rotate(0)}50%{opacity:1;transform:scale(1.08) rotate(12deg)}}
+    @keyframes spin{to{transform:rotate(360deg)}}
+    @keyframes sway{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+    @keyframes eq{0%,100%{height:3px}50%{height:12px}}
+
+    @media (min-width:900px){
+      .sheet{bottom:16px;border-radius:26px;max-height:min(92dvh,960px)}
+      .sheet:before{inset:7px;border-bottom:1px solid rgba(168,130,63,.25);border-radius:20px}
+      .sheet-body{padding-bottom:26px}
+    }
+    @media (max-width:1100px){.swoosh{display:none}}
+    @media (max-width:860px){
+      .intro-grid{grid-template-columns:1fr;gap:40px}
+      .swoosh{display:none}
+    }
+    @media (max-width:600px){
+      .wrap{width:calc(100% - 32px)}
+      .topbar{height:70px}
+      .brand img{width:92px}
+      .brand span{font-size:8px;padding-left:10px;letter-spacing:.18em}
+      .top-cta span{display:none}
+      .top-cta{padding:10px 12px}
+      .hero{padding:20px 0 56px}
+      .eyebrow{font-size:10px;letter-spacing:.24em;gap:10px}
+      .eyebrow.lined:before,.eyebrow.lined:after{width:22px}
+      .kicker{font-size:10.5px;letter-spacing:.22em}
+      h1{font-size:clamp(46px,13.5vw,70px)}
+      .hero-foot{font-size:9.5px;letter-spacing:.24em}
+      .intro{padding:64px 0}
+      .intro p{font-size:15px}
+      .seal{padding:34px 22px 30px}
+      .seal .spk{display:none}
+      .music{padding:56px 0 80px}
+      .card{padding:44px 12px 30px;border-radius:4px}
+      .card-corner{width:30px;height:30px}
+      .card-head .caps{font-size:13px;letter-spacing:.14em}
+      .song{grid-template-columns:42px 32px 1fr 34px;gap:0 10px;padding:11px 4px}
+      .song:after{left:52px}
+      .tile{width:42px;height:42px}
+      .tile svg{width:21px;height:21px}
+      .num{font-size:19px}
+      .song-title{font-size:14.5px}
+      .song-detail{font-size:11.5px}
+      .song-play{width:32px;height:32px}
+      footer{flex-direction:column;align-items:flex-start;gap:8px}
+      .sheet-body{padding-left:16px;padding-right:16px}
+      .controls{gap:18px}
+    }
+    @media (prefers-reduced-motion:reduce){
+      *,*:before,*:after{animation:none!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+      .reveal{opacity:1;transform:none}
+    }
   </style>
 </head>
 <body>
-  <div class="ambient"><div class="glow one"></div><div class="glow two"></div></div><div class="grain"></div><div class="snow" id="snow"></div>
-  <header class="wrap topbar"><a class="brand" href="#" aria-label="Colégio Motiva — Especial de Natal"><img class="brand-logo" src="/motiva-logo.svg" alt="Colégio Motiva" width="224" height="70"><span class="brand-label">ESPECIAL DE NATAL</span></a><span class="top-note">Uma celebração em família · 2026</span></header>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-spark" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0c.7 6.3 3.2 9.6 12 12-8.8 2.4-11.3 5.7-12 12-.7-6.3-3.2-9.6-12-12C8.8 9.6 11.3 6.3 12 0z"/></symbol>
+      <symbol id="i-flake" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"><path d="M12 1.5v21M2.9 6.75l18.2 10.5M2.9 17.25l18.2-10.5"/><path d="M9.5 3.5 12 6l2.5-2.5M9.5 20.5 12 18l2.5 2.5M3.6 10.2l3.4.8-1 3.4M20.4 13.8l-3.4-.8 1-3.4M3.6 13.8 7 13l-1-3.4M20.4 10.2 17 11l1 3.4"/></g></symbol>
+      <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M6 3.8v16.4c0 .9 1 1.4 1.7.9l12.1-8.2c.7-.5.7-1.4 0-1.9L7.7 2.9C7 2.4 6 2.9 6 3.8z"/></symbol>
+      <symbol id="i-pause" viewBox="0 0 24 24"><rect x="5.5" y="3.5" width="4.5" height="17" rx="1.3" fill="currentColor"/><rect x="14" y="3.5" width="4.5" height="17" rx="1.3" fill="currentColor"/></symbol>
+      <symbol id="i-prev" viewBox="0 0 24 24"><path fill="currentColor" d="M19 4.6v14.8c0 .8-.9 1.3-1.6.8L7.6 13c-.6-.4-.6-1.4 0-1.8l9.8-7.4c.7-.5 1.6 0 1.6.8z"/><rect x="4" y="4" width="2.6" height="16" rx="1.2" fill="currentColor"/></symbol>
+      <symbol id="i-next" viewBox="0 0 24 24"><path fill="currentColor" d="M5 4.6v14.8c0 .8.9 1.3 1.6.8l9.8-7.2c.6-.4.6-1.4 0-1.8L6.6 3.8C5.9 3.3 5 3.8 5 4.6z"/><rect x="17.4" y="4" width="2.6" height="16" rx="1.2" fill="currentColor"/></symbol>
+      <symbol id="i-down" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></symbol>
+      <symbol id="i-lyrics" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M4 6h11M4 10.5h11M4 15h7"/><path fill="currentColor" d="M17 8.5v8.3a2.4 2.4 0 1 1-1.6-2.3V7.2l5-1.2v2.2z"/></symbol>
+      <symbol id="i-list" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M9 6h11M9 12h11M9 18h11"/></g><circle cx="4.5" cy="6" r="1.4" fill="currentColor"/><circle cx="4.5" cy="12" r="1.4" fill="currentColor"/><circle cx="4.5" cy="18" r="1.4" fill="currentColor"/></symbol>
+      <symbol id="i-corner" viewBox="0 0 44 44"><g fill="none" stroke="currentColor" stroke-width="1"><path d="M2 30V8a6 6 0 0 1 6-6h22"/><path d="M6 24V12a6 6 0 0 1 6-6h12" opacity=".6"/></g><path fill="currentColor" d="M12 9c.3 2.3 1.2 3.4 4 4-2.8.6-3.7 1.7-4 4-.3-2.3-1.2-3.4-4-4 2.8-.6 3.7-1.7 4-4z"/></symbol>
+      <!-- ícones das músicas (como no livreto) -->
+      <symbol id="m-star8" viewBox="0 0 24 24"><path fill="currentColor" d="M12 1.8l1.7 6.1 5.5-3.1-3.1 5.5 6.1 1.7-6.1 1.7 3.1 5.5-5.5-3.1-1.7 6.1-1.7-6.1-5.5 3.1 3.1-5.5L1.8 12l6.1-1.7-3.1-5.5 5.5 3.1z"/></symbol>
+      <symbol id="m-candle" viewBox="0 0 24 24"><path fill="currentColor" d="M12 1.5c1.9 2.1 2.6 3.6 2.6 4.9a2.6 2.6 0 0 1-5.2 0c0-1.3.7-2.8 2.6-4.9z"/><rect x="8.8" y="10.5" width="6.4" height="9.5" rx="1.2" fill="currentColor"/><path d="M6 21.5h12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+      <symbol id="m-angel" viewBox="0 0 24 24"><ellipse cx="12" cy="2.6" rx="3" ry="1" fill="none" stroke="currentColor" stroke-width="1.2"/><circle cx="12" cy="6.3" r="2.3" fill="currentColor"/><path fill="currentColor" d="M3 8.5c3 .2 5.6 1.8 6.6 4.6l-.9 5.2C5.4 16.6 3.5 13 3 8.5zM21 8.5c-3 .2-5.6 1.8-6.6 4.6l.9 5.2c3.3-1.7 5.2-5.3 5.7-9.8z" opacity=".85"/><path fill="currentColor" d="M12 9.3c-1.8 0-2.9 1.4-2.9 3.2L7.6 22h8.8l-1.5-9.5c0-1.8-1.1-3.2-2.9-3.2z"/></symbol>
+      <symbol id="m-wheat" viewBox="0 0 24 24"><path d="M12 23V7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path fill="currentColor" d="M12 7.5c-1.2-1.4-1.2-3.6 0-5.5 1.2 1.9 1.2 4.1 0 5.5zM12 11.5c-2.7.1-4.6-1.3-5.2-3.7 2.7-.1 4.6 1.3 5.2 3.7zm0 0c2.7.1 4.6-1.3 5.2-3.7-2.7-.1-4.6 1.3-5.2 3.7zM12 15.5c-2.7.1-4.6-1.3-5.2-3.7 2.7-.1 4.6 1.3 5.2 3.7zm0 0c2.7.1 4.6-1.3 5.2-3.7-2.7-.1-4.6 1.3-5.2 3.7zM12 19.5c-2.7.1-4.6-1.3-5.2-3.7 2.7-.1 4.6 1.3 5.2 3.7zm0 0c2.7.1 4.6-1.3 5.2-3.7-2.7-.1-4.6 1.3-5.2 3.7z"/></symbol>
+      <symbol id="m-manger" viewBox="0 0 24 24"><path fill="currentColor" d="M18.5 1.5c.2 1.6.8 2.3 2.5 2.7-1.7.4-2.3 1.1-2.5 2.7-.2-1.6-.8-2.3-2.5-2.7 1.7-.4 2.3-1.1 2.5-2.7z"/><circle cx="9" cy="9.4" r="2.2" fill="currentColor"/><path fill="currentColor" d="M10.5 12.2c1.4-2 5.5-2.4 8-1v1.8z"/><path fill="currentColor" d="M3.5 12.5h17l-2.3 5H5.8z"/><path d="M7.2 17.5 5.2 22M16.8 17.5l2 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+      <symbol id="m-tree" viewBox="0 0 24 24"><path fill="currentColor" d="M12 1.5l3.8 5.3h-1.9l4.3 5.3h-2.1l4.4 5.6H3.5l4.4-5.6H5.8l4.3-5.3H8.2z"/><rect x="10.8" y="17.7" width="2.4" height="4.3" rx=".6" fill="currentColor"/></symbol>
+      <symbol id="m-crown" viewBox="0 0 24 24"><path fill="currentColor" d="M2.5 7.5l5 4.4L12 4l4.5 7.9 5-4.4-2 10.5h-15z"/><rect x="4.5" y="19.3" width="15" height="2.4" rx=".8" fill="currentColor"/><circle cx="2.5" cy="7" r="1.3" fill="currentColor"/><circle cx="21.5" cy="7" r="1.3" fill="currentColor"/><circle cx="12" cy="3.2" r="1.3" fill="currentColor"/></symbol>
+      <symbol id="m-star4" viewBox="0 0 24 24"><path fill="currentColor" d="M12 1.5c.6 5.6 2.6 8.8 10.5 10.5-7.9 1.7-9.9 4.9-10.5 10.5-.6-5.6-2.6-8.8-10.5-10.5C9.4 10.3 11.4 7.1 12 1.5z"/><path fill="currentColor" d="M19.5 2.5c.2 1.3.7 1.9 2 2.2-1.3.3-1.8.9-2 2.2-.2-1.3-.7-1.9-2-2.2 1.3-.3 1.8-.9 2-2.2z" opacity=".8"/></symbol>
+      <symbol id="m-heart" viewBox="0 0 24 24"><path fill="currentColor" d="M12 21.2S3.5 16 3.5 9.8A4.7 4.7 0 0 1 12 7a4.7 4.7 0 0 1 8.5 2.8c0 6.2-8.5 11.4-8.5 11.4z"/></symbol>
+      <symbol id="m-people" viewBox="0 0 24 24"><circle cx="6.3" cy="8.4" r="2.3" fill="currentColor"/><circle cx="17.7" cy="8.4" r="2.3" fill="currentColor"/><circle cx="12" cy="6.6" r="2.7" fill="currentColor"/><path fill="currentColor" d="M6.3 11.8c-2.6 0-4.3 2-4.3 4.7V19h4.6v-2.6c0-1.6.6-3 1.6-4.1-.5-.3-1.2-.5-1.9-.5zM17.7 11.8c2.6 0 4.3 2 4.3 4.7V19h-4.6v-2.6c0-1.6-.6-3-1.6-4.1.5-.3 1.2-.5 1.9-.5zM12 10.4c-2.9 0-5 2.3-5 5.4V20h10v-4.2c0-3.1-2.1-5.4-5-5.4z"/></symbol>
+    </defs>
+  </svg>
+
+  <header class="wrap topbar">
+    <a class="brand" href="#" aria-label="Colégio Motiva — Especial de Natal"><img src="/motiva-logo-pine.svg" alt="Colégio Motiva" width="224" height="65"><span>Especial de Natal</span></a>
+    <a class="top-cta" href="#musicas"><svg aria-hidden="true"><use href="#i-play"/></svg><span>Lista de músicas</span></a>
+  </header>
+
   <main>
-    <section class="wrap hero">
-      <div class="hero-copy">
-        <div class="eyebrow">O encanto do Natal está no ar</div>
-        <h1>Uma trilha de<br><em>encantamento.</em></h1>
-        <p>O Natal ganha ainda mais sentido quando celebramos juntos. Preparamos uma seleção especial de músicas e momentos para você viver, com sua família, a alegria dessa época tão bonita.</p>
-        <div class="hero-actions"><a class="primary" href="#cantatas"><span class="play-icon">▶</span> Ouvir as cantatas</a><a class="quiet-link" href="#mensagem">Uma mensagem especial ↓</a></div>
+    <!-- Capa -->
+    <section class="hero" aria-labelledby="titulo">
+      <div class="bg-ornaments" aria-hidden="true">
+        <span class="orn spark" style="width:20px;height:20px;top:4%;left:79%"><svg><use href="#i-spark"/></svg></span>
+        <span class="orn spark" style="width:11px;height:11px;top:11%;left:84%;animation-delay:-2s"><svg><use href="#i-spark"/></svg></span>
+        <span class="orn spark" style="width:9px;height:9px;top:22%;left:7%;animation-delay:-1s"><svg><use href="#i-spark"/></svg></span>
+        <span class="orn spark" style="width:14px;height:14px;top:30%;left:11%;animation-delay:-3s"><svg><use href="#i-spark"/></svg></span>
+        <span class="orn flake" style="width:26px;height:26px;top:38%;left:86%"><svg><use href="#i-flake"/></svg></span>
+        <span class="orn flake" style="width:22px;height:22px;top:52%;left:8%;animation-duration:55s"><svg><use href="#i-flake"/></svg></span>
+        <span class="orn spark" style="width:12px;height:12px;top:47%;left:91%;animation-delay:-1.5s"><svg><use href="#i-spark"/></svg></span>
+        <span class="orn spark" style="width:10px;height:10px;top:64%;left:5%;animation-delay:-4s"><svg><use href="#i-spark"/></svg></span>
+        <span class="orn flake" style="width:20px;height:20px;top:66%;left:89%;animation-duration:48s"><svg><use href="#i-flake"/></svg></span>
+        <span class="orn spark" style="width:16px;height:16px;top:76%;left:14%;animation-delay:-2.5s"><svg><use href="#i-spark"/></svg></span>
+        <span class="orn spark" style="width:9px;height:9px;top:82%;left:82%;animation-delay:-.5s"><svg><use href="#i-spark"/></svg></span>
       </div>
-      <div class="hero-art" aria-hidden="true"><span class="float-decoration c">✧</span><span class="float-decoration d">✦</span><span class="float-decoration e">✳</span><img class="hero-image" src="https://images.unsplash.com/photo-1546087503-877441bad44f?auto=format&fit=crop&w=900&q=85" alt="" fetchpriority="high"><span class="ornament a">✧</span><span class="ornament b">✳</span><span class="art-caption">Que a magia floresça.</span></div>
+      <div class="wrap hero-inner">
+        <span class="eyebrow lined">Especial de Natal</span>
+        <span class="kicker">Cantata Natalina · 2026 · Campus</span>
+        <h1 id="titulo">O maior presente de <em>Natal.</em></h1>
+        <div class="drawing"><picture><source srcset="/presepio.webp" type="image/webp"><img src="/presepio.png" alt="Desenho infantil do presépio: Maria, o menino Jesus na manjedoura e José" width="711" height="373" fetchpriority="high"></picture></div>
+        <p class="tagline"><svg aria-hidden="true"><use href="#i-spark"/></svg>Que a magia floresça.<svg aria-hidden="true"><use href="#i-spark"/></svg></p>
+        <div class="divider" aria-hidden="true"><svg><use href="#i-flake"/></svg></div>
+        <p class="hero-foot">Uma celebração em família</p>
+        <a class="primary" href="#musicas"><span class="pi"><svg aria-hidden="true"><use href="#i-play"/></svg></span>Ouvir as músicas</a>
+      </div>
     </section>
-    <div class="wrap intro-strip"><span>Memórias que aquecem o coração</span><span>Feito com carinho pela comunidade Motiva</span></div>
-    <section class="wrap music-section" id="cantatas">
-      <div class="section-head reveal"><div><div class="section-kicker">Aperte o play</div><h2>O nosso especial<br>de Natal</h2></div><p class="section-desc">Escolha uma música, acomode-se e aproveite esse momento especial. Você pode pausar, avançar ou voltar quando quiser.</p></div>
-      <div class="player-layout reveal">
-        <div class="player-card">
-          <div class="video-frame"><span class="frame-corner tl"></span><span class="frame-corner br"></span><div id="player-placeholder" style="position:absolute;inset:0;display:grid;place-items:center;color:#e4d3ad;font:italic 16px var(--serif)">Prepare a sua sessão de Natal ✦</div><div id="youtube-player"></div></div>
-          <div class="player-meta"><div class="now-label">Tocando agora · especial de Natal</div><div class="track-title" id="current-title">Música 01</div><div class="track-sub" id="current-sub">Coral · Especial de Natal Motiva</div>
-            <div class="controls"><button class="control-btn" id="prev" aria-label="Música anterior">↶</button><button class="control-btn main" id="toggle" aria-label="Reproduzir ou pausar">▶</button><button class="control-btn" id="next" aria-label="Próxima música">↷</button></div>
-            <div class="timeline"><span id="elapsed">0:00</span><div class="trackbar" id="seek" role="slider" aria-label="Progresso da música" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0"><div class="trackbar-fill" id="progress"></div></div><span id="duration">0:00</span></div>
-          </div>
+
+    <!-- Uma trilha de encantamento -->
+    <section class="intro" aria-labelledby="trilha">
+      <div class="bg-ornaments" aria-hidden="true">
+        <span class="orn spark" style="width:18px;height:18px;top:14%;left:90%"><svg><use href="#i-spark"/></svg></span>
+        <span class="orn flake" style="width:24px;height:24px;top:22%;left:80%"><svg><use href="#i-flake"/></svg></span>
+        <span class="orn spark" style="width:10px;height:10px;top:80%;left:6%;animation-delay:-2s"><svg><use href="#i-spark"/></svg></span>
+        <span class="orn flake" style="width:20px;height:20px;top:86%;left:12%;animation-duration:52s"><svg><use href="#i-flake"/></svg></span>
+      </div>
+      <div class="wrap intro-grid">
+        <div class="reveal">
+          <span class="eyebrow left">O encanto do Natal está no ar</span>
+          <h2 id="trilha">Uma trilha de <em>encantamento.</em></h2>
+          <div class="divider" aria-hidden="true"><svg><use href="#i-spark"/></svg></div>
+          <p>O Natal ganha ainda mais sentido quando celebramos juntos. Preparamos uma seleção especial de músicas e momentos para você viver, com sua família, a alegria dessa época tão bonita.</p>
         </div>
-        <aside class="queue"><div class="queue-head"><h3>Lista de músicas</h3><span class="queue-count">10 FAIXAS</span></div><div class="track-list" id="track-list"></div><div class="queue-foot"><strong>Sobre a seleção</strong><br>Uma seleção de apresentações em coral e solo, preparada com carinho para o Especial de Natal Motiva.</div></aside>
+        <div class="seal reveal">
+          <svg class="spk l" aria-hidden="true"><use href="#i-spark"/></svg><svg class="spk r" aria-hidden="true"><use href="#i-spark"/></svg>
+          <div class="seal-title">Memórias que aquecem o coração</div>
+          <div class="divider" aria-hidden="true"><svg><use href="#i-spark"/></svg></div>
+          <div class="seal-sub">Feito com carinho pela comunidade Motiva</div>
+        </div>
       </div>
     </section>
-    <section class="message wrap reveal" id="mensagem"><blockquote>“Que a alegria do Natal ilumine nossos lares e nos lembre de que os melhores presentes são os momentos que compartilhamos.”</blockquote><p>Com carinho, equipe Motiva</p></section>
+
+    <!-- Lista de músicas -->
+    <section class="music" id="musicas" aria-labelledby="lista">
+      <div class="wrap">
+        <div class="card reveal">
+          <svg class="card-corner tl" aria-hidden="true"><use href="#i-corner"/></svg><svg class="card-corner tr" aria-hidden="true"><use href="#i-corner"/></svg>
+          <svg class="card-corner bl" aria-hidden="true"><use href="#i-corner"/></svg><svg class="card-corner br" aria-hidden="true"><use href="#i-corner"/></svg>
+          <svg class="swoosh right" viewBox="0 0 150 420" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1"><path d="M140 0C40 80 160 190 60 260S90 380 20 420"/><path d="M150 20C60 100 170 200 75 270S105 390 40 420" opacity=".6"/><path d="M130 0C30 70 150 180 48 255S78 370 5 420" opacity=".4"/></g></svg>
+          <svg class="swoosh left" viewBox="0 0 150 420" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1"><path d="M140 0C40 80 160 190 60 260S90 380 20 420"/><path d="M150 20C60 100 170 200 75 270S105 390 40 420" opacity=".6"/></g></svg>
+          <div class="card-head">
+            <div class="caps">Cantata Natalina 2026 – Campus</div>
+            <div class="caps gold">Colégio Motiva</div>
+            <h2 id="lista">Lista de músicas</h2>
+            <span class="tag"><svg aria-hidden="true"><use href="#i-spark"/></svg><span id="track-count">10 faixas</span><svg aria-hidden="true"><use href="#i-spark"/></svg></span>
+          </div>
+          <ol class="songs" id="songs"></ol>
+          <p class="card-foot">Toque em uma música para assistir e acompanhar a letra.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mensagem -->
+    <section class="message wrap reveal" aria-label="Mensagem da equipe Motiva">
+      <div class="mini-title">Cantata Natalina <b>2026</b></div>
+      <blockquote>“Que a alegria do Natal ilumine nossos lares e nos lembre de que os melhores presentes são os momentos que compartilhamos.”</blockquote>
+      <div class="drawing"><picture><source srcset="/presepio.webp" type="image/webp"><img src="/presepio.png" alt="" width="711" height="373" loading="lazy"></picture></div>
+      <div class="divider" aria-hidden="true"><svg><use href="#i-spark"/></svg></div>
+      <p class="sign">Com carinho, equipe Motiva</p>
+    </section>
   </main>
-  <footer class="wrap"><span class="footer-brand">MOTIVA · NATAL 2026</span><span>Um momento para celebrar juntos.</span><span class="made">Criado por <a href="https://instagram.com/andrelmmartins" target="_blank" rel="noopener noreferrer" aria-label="Instagram de André Martins">André Martins</a> © 2026</span></footer>
-  <script src="https://www.youtube.com/iframe_api"></script>
+
+  <footer class="wrap">
+    <span><b>MOTIVA</b> · NATAL 2026 · Um momento para celebrar juntos.</span>
+    <span>Criado por <a href="https://instagram.com/andrelmmartins" target="_blank" rel="noopener noreferrer">André Martins</a> © 2026</span>
+  </footer>
+
+  <!-- Player em bottom sheet -->
+  <div class="backdrop" id="backdrop" aria-hidden="true"></div>
+  <section class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="now-title" tabindex="-1" aria-hidden="true">
+    <div class="sheet-top" id="sheet-top">
+      <div class="grip" aria-hidden="true"></div>
+      <div class="sheet-bar">
+        <span class="sheet-count" id="sheet-count">Música 01 de 10</span>
+        <button class="icon-btn" id="sheet-min" type="button" aria-label="Minimizar player"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+      </div>
+    </div>
+    <div class="sheet-body" id="sheet-body">
+      <div class="video">
+        <div id="yt-player"></div>
+        <div class="video-msg" id="video-msg" hidden></div>
+      </div>
+      <div class="now">
+        <span class="tile" id="now-tile" aria-hidden="true"></span>
+        <div><h3 class="now-title" id="now-title">—</h3><div class="now-detail" id="now-detail"></div></div>
+      </div>
+      <div class="progress">
+        <span id="t-now">0:00</span>
+        <div class="bar" id="bar" role="slider" tabindex="0" aria-label="Posição da música" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-valuetext="0:00">
+          <div class="bar-track"><div class="bar-fill" id="bar-fill"></div><div class="bar-knob" id="bar-knob"></div></div>
+        </div>
+        <span id="t-total">--:--</span>
+      </div>
+      <div class="controls">
+        <button class="ctrl" id="prev" type="button" aria-label="Música anterior"><svg aria-hidden="true"><use href="#i-prev"/></svg></button>
+        <button class="ctrl main" id="toggle" type="button" aria-label="Reproduzir"><svg aria-hidden="true"><use href="#i-play"/></svg></button>
+        <button class="ctrl" id="next" type="button" aria-label="Próxima música"><svg aria-hidden="true"><use href="#i-next"/></svg></button>
+      </div>
+      <div class="tabs" role="tablist" aria-label="Conteúdo do player">
+        <button class="tab" role="tab" id="tab-lyrics" aria-controls="panel-lyrics" aria-selected="true" type="button"><svg aria-hidden="true"><use href="#i-lyrics"/></svg>Letra</button>
+        <button class="tab" role="tab" id="tab-queue" aria-controls="panel-queue" aria-selected="false" tabindex="-1" type="button"><svg aria-hidden="true"><use href="#i-list"/></svg>Músicas</button>
+      </div>
+      <div class="panel" id="panel-lyrics" role="tabpanel" aria-labelledby="tab-lyrics">
+        <div class="lyrics-head divider" aria-hidden="true"><svg><use href="#i-spark"/></svg></div>
+        <div class="lyrics" id="lyrics"></div>
+      </div>
+      <div class="panel" id="panel-queue" role="tabpanel" aria-labelledby="tab-queue" hidden>
+        <ol class="queue" id="queue"></ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mini player -->
+  <div class="mini" id="mini" aria-hidden="true">
+    <button class="mini-open" id="mini-open" type="button" aria-label="Abrir player">
+      <span class="tile" id="mini-tile" aria-hidden="true"></span>
+      <span class="mini-text"><span class="mini-title" id="mini-title"></span><span class="mini-detail" id="mini-detail"></span></span>
+    </button>
+    <button class="mini-btn main" id="mini-toggle" type="button" aria-label="Reproduzir"><svg aria-hidden="true"><use href="#i-play"/></svg></button>
+    <button class="mini-btn" id="mini-next" type="button" aria-label="Próxima música"><svg aria-hidden="true"><use href="#i-next"/></svg></button>
+    <button class="mini-btn" id="mini-close" type="button" aria-label="Fechar player"><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+    <div class="mini-progress" aria-hidden="true"><i id="mini-fill"></i></div>
+  </div>
+
   <script>
-    // Playlist enviada pela equipe: os títulos são carregados automaticamente dos metadados públicos do YouTube.
+    /*
+     * Playlist da Cantata Natalina 2026 — ordem e letras conforme o livreto (Canva).
+     * Para editar: title (só o nome da música), detail (intérprete na cantata),
+     * videoId (YouTube), icon/tone (ícone do livreto) e lyrics.
+     */
     const tracks = [
-      {title:'Música 01', detail:'Coral · Especial de Natal Motiva', videoId:'RPRDK8OrPv0', start:0, symbol:'✧'},
-      {title:'Oh Vem, Oh Vem Emanuel', detail:'Coral · Especial de Natal Motiva', videoId:'KkpF5-z9dqk', start:0, symbol:'❄'},
-      {title:'Maria e o Anjo', detail:'Solo · Especial de Natal Motiva', videoId:'BnFK6-ySDUY', start:0, symbol:'✦'},
-      {title:'Música 04', detail:'Coral · Especial de Natal Motiva', videoId:'ND4xTf2afCs', start:0, symbol:'✳'},
-      {title:'Música 05', detail:'Solo · Especial de Natal Motiva', videoId:'DlKcgOlfWhw', start:0, symbol:'❋'},
-      {title:'Música 06', detail:'Coral · Especial de Natal Motiva', videoId:'-SUKdSTggxQ', start:0, symbol:'✧'},
-      {title:'Música 07', detail:'Coral · Especial de Natal Motiva', videoId:'QsXYUIFuEG8', start:0, symbol:'❄'},
-      {title:'Música 08', detail:'Coral · Especial de Natal Motiva', videoId:'rKnIJp8f_Cc', start:0, symbol:'✦'},
-      {title:'Música 09', detail:'Coral · Especial de Natal Motiva', videoId:'i_3QXsYQG9Y', start:0, symbol:'✳'},
-      {title:'Música 10', detail:'Coral · Especial de Natal Motiva', videoId:'vO5HksIO6Dk', start:0, symbol:'❋'}
+      {
+        title: 'Nas Estrelas', detail: 'Coral',
+        videoId: 'RPRDK8OrPv0', start: 0, icon: 'star8', tone: 'red',
+        lyrics: `Noite Feliz! Noite Feliz!
+
+Nas estrelas vejo a sua mão
+E no vento ouço a sua voz
+Deus domina sobre terra e mar
+O que Ele é pra mim
+
+Eu sei o sentido do Natal
+Pois na história tem o seu lugar
+Cristo veio para nos salvar
+O que Ele é pra mim
+
+Até que um dia, seu amor senti
+Sua imensa graça recebi
+Descobri então que Deus
+Não vive longe lá no céu
+Sem se importar comigo. Não!
+Mas agora ao meu lado está
+Cada dia sinto seu cuidar
+Ajudando-me a caminhar
+Tudo Ele é pra mim
+
+Tudo é Jesus pra mim!
+Tudo é Jesus pra…
+Glóóóória!
+Glória a Deus nas alturas`
+      },
+      {
+        title: 'Aleluia (Hallelujah)', detail: 'Instrumental',
+        videoId: '_mYJSjjV9vI', start: 0, icon: 'candle', tone: 'green',
+        lyrics: `Pai, eu quero Te amar
+Tocar o Teu coração
+E me derramar aos Teus pés
+Mais perto quero estar, Senhor
+E Te adorar com tudo o que eu sou
+E Te render glória e aleluia
+
+Aleluia, aleluia
+Aleluia, aleluia
+
+Quando lutas vierem me derrubar
+Firmado em Ti eu estarei
+Pois Tu és o meu refúgio, ó Deus
+E não importa onde estiver
+No vale ou no monte, adorarei
+A Ti eu canto glória e aleluia
+
+Aleluia, aleluia
+Aleluia, aleluia
+
+Senhor, preciso do Teu olhar
+Ouvir as batidas do Teu coração
+Me esconder nos Teus braços, ó Pai
+Toda minh'alma deseja a Ti
+Junto com os anjos cantarei
+Tu és santo, exaltado, aleluia
+
+Aleluia, aleluia
+Aleluia, aleluia
+Aleluia, aleluia`
+      },
+      {
+        title: 'Maria e o Anjo', detail: 'Dueto',
+        videoId: 'BnFK6-ySDUY', start: 0, icon: 'angel', tone: 'purple',
+        lyrics: `Quem serás tu criatura bela
+Que encheu meu quarto com tua luz
+O teu olhar me trouxe a paz
+Tua presença me refaz
+
+Eu sou o Anjo Gabriel
+Venho em nome do Senhor
+Darás a luz ao Salvador
+Serás a mãe do Emanuel
+
+Porque teus lábios tremem tanto assim
+Porque não tira os seus olhos de mim
+
+Há tanta graça estar diante de ti
+E o céu inteiro espera por teu sim
+
+Não temas doce anjo do Senhor
+Escuta o que agora eu vou falar
+Sorria e vai ao céu anunciar
+Sim eu serei a mãe do Salvador
+
+Ave Maria, quanta alegria
+O céu se encheu de luz
+Pois vai nascer Jesus
+Santa Maria, Deus escolheu-te bem
+Todos os Anjos cantam Amém!`
+      },
+      {
+        title: 'Entrando em Belém', detail: 'Coral das Crianças',
+        videoId: 'ND4xTf2afCs', start: 0, icon: 'wheat', tone: 'amber',
+        lyrics: `Entrando em Belém, Maria e José,
+Uma estalagem estavam a procurar,
+Para o menino abrigar.
+
+Bateram aqui, bateram ali,
+Sempre o não a escutar.
+Bateram aqui, bateram ali,
+E não acharam um lugar.
+
+Entrando em Belém, Maria e José,
+Uma estalagem estavam a procurar,
+Para o menino abrigar.
+
+Bateram aqui, bateram ali,
+Sempre o não a escutar.
+Bateram aqui, bateram ali,
+E não acharam um lugar.`
+      },
+      {
+        title: 'Noite Feliz', detail: 'Solo • Renato Santiago (pai da Lavínia, 4º ano)',
+        videoId: 'DlKcgOlfWhw', start: 0, icon: 'manger', tone: 'navy',
+        lyrics: `Noite feliz, noite feliz
+Ó Senhor, Deus de amor
+Pobrezinho nasceu em Belém
+Eis na lapa Jesus, nosso bem
+Dorme em paz, ó Jesus
+Dorme em paz, ó Jesus`
+      },
+      {
+        title: 'É Natal', detail: 'Solo e Coral',
+        videoId: '-SUKdSTggxQ', start: 0, icon: 'tree', tone: 'red',
+        lyrics: `Um menino nos nasceu
+Um filho se nos deu
+Veio trazer salvação
+É a luz na escuridão
+
+Abra o seu coração
+Sinta a paz entrar
+É Jesus o Messias
+Veio habitar
+
+Esperança que invade
+O natal chegou
+Com sua luz sobre nós
+Vamos o adorar
+
+É natal do menino Jesus
+A estrela que brilha no céu nos conduz
+Vamos cantar, juntos louvar
+Aleluia, aleluia!
+
+É natal do filho de Deus
+Vida nova a todos ofereceu
+O mundo inteiro vê a luz brilhar
+Aleluia, aleluia!`
+      },
+      {
+        title: 'Bebê Jesus', detail: 'Tia Bianca e Coral das Crianças',
+        videoId: 'HiRLePyvuwE', start: 0, icon: 'crown', tone: 'green',
+        lyrics: `Ele era um Rei
+Com todo poder
+Mas do Céu desceu
+Tornou-se um bebê
+Não foi em hospital
+Nasceu num curral
+Só pra salvar
+A mim e a você
+
+Olhem a estrela
+Anunciando
+Glória a Deus
+Pois já nasceu
+Bebê Jesus
+
+Cantem os anjos
+Tragam presentes
+Glória a Deus
+Pois já nasceu
+Bebê Jesus.`
+      },
+      {
+        title: 'Os Reis Magos', detail: 'Coral das Crianças',
+        videoId: 'epcrddytSQc', start: 0, icon: 'star4', tone: 'purple',
+        lyrics: `Quando Jesus chegou
+Uma grande luz brilhou
+E anunciou a todos os pastores
+Onde estava o grande Rei
+
+Diante do Rei Jesus
+Prostrados o adoraram
+E suas ofertas eles entregaram
+Ouro, incenso e mirra.
+
+Quando Jesus chegou
+Uma grande luz brilhou
+E anunciou a todos os pastores
+Onde estava o grande Rei
+
+Diante do Rei Jesus
+Prostrados o adoraram
+E suas ofertas eles entregaram
+Ouro, incenso e mirra.
+
+Aquela estrela de Belém
+Que hoje brilha em mim também
+Anunciando a quem passar
+Que Jesus em mim está.
+
+Aquela estrela de Belém
+Que hoje brilha em mim também
+Anunciando a quem passar
+Que Jesus em mim está.
+
+Brilha, brilha a Tua luz
+Brilha, brilha a Tua luz
+Brilha, brilha a Tua luz
+Brilha, brilha a Tua luz
+
+Aquela estrela de Belém
+Que hoje brilha em mim também
+Anunciando a quem passar
+Que Jesus em mim está.
+
+Aquela estrela de Belém
+Que hoje brilha em mim também
+Anunciando a quem passar
+Que Jesus em mim está.
+
+Quando Jesus chegou.
+Uma grande luz brilhou.`
+      },
+      {
+        title: 'Então é Natal', detail: 'Coral',
+        videoId: 'jN7zqpcBGSQ', start: 0, icon: 'heart', tone: 'amber',
+        lyrics: `Então, é Natal
+E o que você fez?
+O ano termina
+E nasce outra vez
+
+Então, é Natal
+A festa Cristã
+Do velho e do novo
+Do amor como um todo
+
+Então, bom Natal
+E um Ano Novo também
+Que seja feliz quem
+Souber o que é o bem
+
+Então, é Natal
+Pro enfermo e pro são
+Pro rico e pro pobre
+Num só coração
+
+Então, bom Natal
+Pro branco e pro negro
+Amarelo e vermelho
+Pra paz, afinal
+
+Então, bom Natal
+E um Ano Novo também
+Que seja feliz quem
+Souber o que é o bem
+
+Então, é Natal
+O que a gente fez?
+O ano termina
+E começa outra vez
+
+E então, é Natal
+A festa Cristã
+Do velho e do novo
+Do amor como um todo
+
+Então, bom Natal
+E um Ano Novo também
+Que seja feliz quem
+Souber o que é o bem
+
+Harehama, há quem ama
+Harehama, ah
+
+Então, é Natal
+O que a gente fez?
+O ano termina
+E começa outra vez
+
+Hiroshima
+Nagasaki
+Mururoa, ah
+
+É Natal
+É Natal
+É Natal.`
+      },
+      {
+        title: 'Tantas Bênçãos', detail: 'Coral dos Professores e Crianças',
+        videoId: 'vO5HksIO6Dk', start: 0, icon: 'people', tone: 'navy',
+        lyrics: `Ainda me lembro quando um milagre eu pedi
+Com pouca fé, sim, eu temi
+E hoje eu posso ver, foi muito além do meu pensar
+São tantas bênçãos pra contar
+
+Um, dois, três
+Bênçãos que não têm fim
+Perco as contas
+E agradeço o que fez por mim
+
+Deus, eu tenho tantas bênçãos
+Posso em minha vida enxergar
+Quanto mais vejo os detalhes
+Sua bondade posso encontrar
+Pai, e enquanto eu viver
+Sempre irei me lembrar
+Ainda que sejam infinitas
+Suas bênçãos, eu irei contar
+
+E nenhuma fase dura para sempre
+Por isso, eu não vou me esquecer
+Cada motivo que tenho pra ser grato
+Por ter sido tão fiel a mim
+
+Deus, eu tenho tantas bênçãos
+Posso em minha vida enxergar
+Quanto mais vejo os detalhes
+Sua bondade posso encontrar
+Pai, e enquanto eu viver
+Sempre irei me lembrar
+Ainda que sejam infinitas
+Suas bênçãos, eu irei contar
+
+Um, dois, três
+Bênçãos que não têm fim
+Perco as contas
+E agradeço o que fez por mim
+
+Deus, eu tenho tantas bênçãos
+Posso em minha vida enxergar
+Quanto mais vejo os detalhes
+Sua bondade posso encontrar
+Pai, e enquanto eu viver
+Sempre irei me lembrar
+Ainda que sejam infinitas
+Suas bênçãos, eu irei contar
+Ainda que sejam infinitas
+Suas bênçãos, eu irei contar`
+      }
     ];
-    // Busca o título original de cada vídeo no endpoint público oEmbed do YouTube.
-    async function loadYoutubeTitles(){
-      await Promise.all(tracks.map(async track=>{
-        try{
-          const endpoint='https://www.youtube.com/oembed?url='+encodeURIComponent('https://www.youtube.com/watch?v='+track.videoId)+'&format=json';
-          const response=await fetch(endpoint);
-          if(!response.ok) return;
-          const data=await response.json();
-          if(data.title && data.title.trim()) track.title=data.title.trim();
-        }catch(error){ console.info('Não foi possível carregar o título do vídeo:',track.videoId); }
-      }));
-      updateMeta();
+  </script>
+  <script>
+  (() => {
+    const $ = id => document.getElementById(id);
+    const pad = n => String(n).padStart(2, '0');
+    const fmt = s => { s = Math.max(0, Math.floor(s || 0)); return Math.floor(s / 60) + ':' + pad(s % 60); };
+    const icon = (id) => '<svg aria-hidden="true"><use href="#' + id + '"/></svg>';
+    const tileHTML = t => '<span class="tile ' + t.tone + '" aria-hidden="true">' + icon('m-' + t.icon) + '</span>';
+
+    const sheet = $('sheet'), backdrop = $('backdrop'), mini = $('mini');
+    let current = 0, player = null, ready = false, playing = false, started = false;
+    let sheetOpen = false, lastFocus = null, ticker = null, pendingPlay = false, seeking = false;
+
+    $('track-count').textContent = tracks.length + ' faixas';
+
+    /* ---------- Listas ---------- */
+    function songButton(t, i, compact) {
+      return '<li><button class="song" type="button" data-i="' + i + '" aria-label="' + (compact ? '' : 'Ouvir ') + t.title + ' — ' + t.detail + '">' +
+        tileHTML(t) +
+        '<span class="num" aria-hidden="true">' + pad(i + 1) + '</span>' +
+        '<span class="song-text"><span class="song-title">' + t.title + '</span><span class="song-detail">' + t.detail + '</span></span>' +
+        '<span class="song-play" aria-hidden="true">' + icon('i-play') + '<span class="eq"><i></i><i></i><i></i></span></span>' +
+        '</button></li>';
     }
-    let current=0, player=null, ready=false, playing=false, ticker=null;
-    const $=id=>document.getElementById(id);
-    const format=s=>{s=Math.max(0,Math.floor(s||0));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
-    function renderList(){ $('track-list').innerHTML=tracks.map((t,i)=>'<button class="track '+(i===current?'active':'')+'" data-index="'+i+'"><span class="track-thumb">'+t.symbol+'</span><span><span class="track-name">'+t.title+'</span><span class="track-detail">'+t.detail+'</span></span><span class="track-number">'+String(i+1).padStart(2,'0')+'</span></button>').join('');document.querySelectorAll('.track').forEach(b=>b.addEventListener('click',()=>selectTrack(Number(b.dataset.index),true))); }
-    function updateMeta(){const t=tracks[current];$('current-title').textContent=t.title;$('current-sub').textContent=t.detail;renderList();$('duration').textContent='--:--';}
-    function selectTrack(i,autoplay){current=(i+tracks.length)%tracks.length;updateMeta();$('progress').style.width='0%';$('elapsed').textContent='0:00';if(ready){player.loadVideoById({videoId:tracks[current].videoId,startSeconds:tracks[current].start});if(!autoplay)player.pauseVideo();}}
-    function onYouTubeIframeAPIReady(){player=new YT.Player('youtube-player',{width:'100%',height:'100%',videoId:tracks[0].videoId,playerVars:{start:tracks[0].start,controls:1,rel:0,playsinline:1,modestbranding:1,enablejsapi:1},events:{onReady:()=>{ready=true;$('player-placeholder').style.display='none';updateMeta()},onStateChange:e=>{playing=e.data===YT.PlayerState.PLAYING;$('toggle').textContent=playing?'Ⅱ':'▶';if(playing&&!ticker)ticker=setInterval(tick,500);if(!playing&&ticker){clearInterval(ticker);ticker=null}if(e.data===YT.PlayerState.ENDED)selectTrack(current+1,true)}}});}
-    window.onYouTubeIframeAPIReady=onYouTubeIframeAPIReady;
-    function tick(){if(!ready||!playing)return;const now=player.getCurrentTime(),total=player.getDuration();if(!total)return;$('elapsed').textContent=format(now);$('duration').textContent=format(total);$('progress').style.width=Math.min(100,now/total*100)+'%';$('seek').setAttribute('aria-valuenow',String(Math.min(100,Math.round(now/total*100))));}
-    $('toggle').addEventListener('click',()=>{if(!ready)return;if(playing)player.pauseVideo();else{if(player.getPlayerState()===YT.PlayerState.ENDED)player.seekTo(tracks[current].start,true);player.playVideo();}});
-    $('prev').addEventListener('click',()=>selectTrack(current-1,true));$('next').addEventListener('click',()=>selectTrack(current+1,true));
-    $('seek').addEventListener('click',e=>{if(!ready)return;const r=e.currentTarget.getBoundingClientRect(),ratio=(e.clientX-r.left)/r.width;player.seekTo(ratio*player.getDuration(),true);});
-    renderList();updateMeta();loadYoutubeTitles();
-    const snow=$('snow');for(let i=0;i<34;i++){const f=document.createElement('i');f.className='flake';f.style.left=Math.random()*100+'%';f.style.animationDuration=(9+Math.random()*15)+'s';f.style.animationDelay=(-Math.random()*20)+'s';f.style.opacity=(.18+Math.random()*.5);f.style.transform='scale('+(0.5+Math.random()*1.4)+')';snow.appendChild(f)}
-    const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+    $('songs').innerHTML = tracks.map((t, i) => songButton(t, i, false)).join('');
+    $('queue').innerHTML = tracks.map((t, i) => songButton(t, i, true)).join('');
+    document.querySelectorAll('#songs .song').forEach(b => b.addEventListener('click', () => openTrack(+b.dataset.i, b)));
+    document.querySelectorAll('#queue .song').forEach(b => b.addEventListener('click', () => { selectTrack(+b.dataset.i, true); switchTab('lyrics'); $('sheet-body').scrollTo({ top: 0, behavior: 'smooth' }); }));
+
+    function markLists() {
+      document.querySelectorAll('.song').forEach(b => {
+        const on = +b.dataset.i === current && started;
+        b.classList.toggle('is-current', on);
+        b.classList.toggle('is-playing', on && playing);
+        if (on) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current');
+      });
+    }
+
+    /* ---------- UI da faixa ---------- */
+    function renderTrack() {
+      const t = tracks[current];
+      $('sheet-count').textContent = 'Música ' + pad(current + 1) + ' de ' + pad(tracks.length);
+      $('now-title').textContent = t.title;
+      $('now-detail').textContent = t.detail;
+      $('now-tile').className = 'tile ' + t.tone;
+      $('now-tile').innerHTML = icon('m-' + t.icon);
+      $('mini-tile').className = 'tile ' + t.tone;
+      $('mini-tile').innerHTML = icon('m-' + t.icon);
+      $('mini-title').textContent = t.title;
+      $('mini-detail').textContent = t.detail;
+      $('lyrics').textContent = t.lyrics || 'Letra indisponível.';
+      $('prev').disabled = false;
+      $('next').disabled = current >= tracks.length - 1;
+      $('mini-next').disabled = current >= tracks.length - 1;
+      $('video-msg').hidden = true;
+      setProgress(0, 0);
+      markLists();
+      if ('mediaSession' in navigator) {
+        try { navigator.mediaSession.metadata = new MediaMetadata({ title: t.title, artist: 'Cantata Natalina 2026 · Colégio Motiva', album: t.detail }); } catch (e) {}
+      }
+    }
+
+    function setPlayingUI(on) {
+      playing = on;
+      const ic = on ? 'i-pause' : 'i-play', label = on ? 'Pausar' : 'Reproduzir';
+      $('toggle').innerHTML = icon(ic); $('toggle').setAttribute('aria-label', label);
+      $('mini-toggle').innerHTML = icon(ic); $('mini-toggle').setAttribute('aria-label', label);
+      markLists();
+      if (on && !ticker) ticker = setInterval(tick, 250);
+      if (!on && ticker) { clearInterval(ticker); ticker = null; tick(); }
+    }
+
+    function setProgress(now, total) {
+      const pct = total ? Math.min(100, now / total * 100) : 0;
+      $('bar-fill').style.width = pct + '%';
+      $('bar-knob').style.left = pct + '%';
+      $('mini-fill').style.width = pct + '%';
+      $('t-now').textContent = fmt(now);
+      $('t-total').textContent = total ? fmt(total) : '--:--';
+      $('bar').setAttribute('aria-valuenow', String(Math.round(pct)));
+      $('bar').setAttribute('aria-valuetext', fmt(now) + (total ? ' de ' + fmt(total) : ''));
+    }
+    function tick() { if (!ready || seeking) return; setProgress(player.getCurrentTime(), player.getDuration()); }
+
+    /* ---------- Controle de faixas ---------- */
+    function selectTrack(i, play) {
+      if (i < 0 || i >= tracks.length) return;
+      current = i; started = true;
+      renderTrack();
+      if (ready) {
+        if (play) player.loadVideoById({ videoId: tracks[i].videoId, startSeconds: tracks[i].start || 0 });
+        else player.cueVideoById({ videoId: tracks[i].videoId, startSeconds: tracks[i].start || 0 });
+      } else pendingPlay = play;
+    }
+    function openTrack(i, origin) {
+      lastFocus = origin || document.activeElement;
+      if (i !== current || !started) selectTrack(i, true);
+      else if (ready && !playing) player.playVideo();
+      openSheet();
+    }
+    function togglePlay() {
+      if (!ready) return;
+      if (playing) player.pauseVideo();
+      else {
+        if (player.getPlayerState && player.getPlayerState() === YT.PlayerState.ENDED) player.seekTo(tracks[current].start || 0, true);
+        player.playVideo();
+      }
+    }
+    function prev() {
+      if (ready && player.getCurrentTime() > 4) { player.seekTo(tracks[current].start || 0, true); return; }
+      if (current > 0) selectTrack(current - 1, true);
+      else if (ready) player.seekTo(0, true);
+    }
+    function next() { if (current < tracks.length - 1) selectTrack(current + 1, true); }
+
+    $('toggle').addEventListener('click', togglePlay);
+    $('mini-toggle').addEventListener('click', togglePlay);
+    $('prev').addEventListener('click', prev);
+    $('next').addEventListener('click', next);
+    $('mini-next').addEventListener('click', next);
+    if ('mediaSession' in navigator) {
+      try {
+        navigator.mediaSession.setActionHandler('previoustrack', prev);
+        navigator.mediaSession.setActionHandler('nexttrack', next);
+      } catch (e) {}
+    }
+
+    /* ---------- Barra de progresso ---------- */
+    function seekFromEvent(e) {
+      const r = $('bar').getBoundingClientRect();
+      const ratio = Math.min(1, Math.max(0, (e.clientX - r.left) / r.width));
+      const total = ready ? player.getDuration() : 0;
+      setProgress(ratio * total, total);
+      return ratio * total;
+    }
+    $('bar').addEventListener('pointerdown', e => {
+      if (!ready || !player.getDuration()) return;
+      seeking = true; $('bar').setPointerCapture(e.pointerId); seekFromEvent(e);
+    });
+    $('bar').addEventListener('pointermove', e => { if (seeking) seekFromEvent(e); });
+    $('bar').addEventListener('pointerup', e => { if (!seeking) return; seeking = false; player.seekTo(seekFromEvent(e), true); });
+    $('bar').addEventListener('pointercancel', () => { seeking = false; });
+    $('bar').addEventListener('keydown', e => {
+      if (!ready) return;
+      const step = e.key === 'ArrowRight' || e.key === 'ArrowUp' ? 5 : e.key === 'ArrowLeft' || e.key === 'ArrowDown' ? -5 : 0;
+      if (!step) return;
+      e.preventDefault();
+      player.seekTo(Math.max(0, player.getCurrentTime() + step), true); setTimeout(tick, 60);
+    });
+
+    /* ---------- Abas ---------- */
+    function switchTab(name) {
+      ['lyrics', 'queue'].forEach(n => {
+        const on = n === name;
+        $('tab-' + n).setAttribute('aria-selected', on);
+        $('tab-' + n).tabIndex = on ? 0 : -1;
+        $('panel-' + n).hidden = !on;
+      });
+    }
+    $('tab-lyrics').addEventListener('click', () => switchTab('lyrics'));
+    $('tab-queue').addEventListener('click', () => switchTab('queue'));
+    document.querySelector('.tabs').addEventListener('keydown', e => {
+      if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
+      const name = $('tab-lyrics').getAttribute('aria-selected') === 'true' ? 'queue' : 'lyrics';
+      switchTab(name); $('tab-' + name).focus();
+    });
+
+    /* ---------- Abrir / minimizar / fechar ---------- */
+    function openSheet() {
+      if (sheetOpen) return;
+      sheetOpen = true;
+      sheet.style.transform = '';
+      sheet.classList.add('open'); sheet.setAttribute('aria-hidden', 'false');
+      backdrop.classList.add('show');
+      document.documentElement.classList.add('sheet-open');
+      hideMini();
+      $('sheet-body').scrollTop = 0;
+      if (!history.state || !history.state.sheet) history.pushState({ sheet: true }, '');
+      setTimeout(() => $('sheet-min').focus({ preventScroll: true }), 60);
+    }
+    function minimizeSheet(fromPop) {
+      if (!sheetOpen) return;
+      sheetOpen = false;
+      sheet.style.transform = '';
+      sheet.classList.remove('open'); sheet.setAttribute('aria-hidden', 'true');
+      backdrop.classList.remove('show');
+      document.documentElement.classList.remove('sheet-open');
+      if (started) showMini();
+      if (!fromPop && history.state && history.state.sheet) history.back();
+      const target = started ? $('mini-open') : lastFocus;
+      if (target && target.focus) target.focus({ preventScroll: true });
+    }
+    function showMini() { mini.classList.add('show'); mini.setAttribute('aria-hidden', 'false'); document.body.classList.add('has-mini'); }
+    function hideMini() { mini.classList.remove('show'); mini.setAttribute('aria-hidden', 'true'); document.body.classList.remove('has-mini'); }
+    function closePlayer() {
+      if (ready) player.stopVideo();
+      started = false; setPlayingUI(false); hideMini(); markLists();
+    }
+    $('sheet-min').addEventListener('click', () => minimizeSheet());
+    backdrop.addEventListener('click', () => minimizeSheet());
+    $('mini-open').addEventListener('click', () => { lastFocus = $('mini-open'); openSheet(); });
+    $('mini-close').addEventListener('click', closePlayer);
+    window.addEventListener('popstate', () => { if (sheetOpen) minimizeSheet(true); });
+    document.addEventListener('keydown', e => {
+      if (!sheetOpen) return;
+      if (e.key === 'Escape') { e.preventDefault(); minimizeSheet(); return; }
+      if (e.key === 'Tab') { // mantém o foco dentro do player
+        const f = [...sheet.querySelectorAll('button:not([disabled]),[tabindex="0"],a[href]')].filter(el => el.offsetParent !== null);
+        if (!f.length) return;
+        const first = f[0], last = f[f.length - 1];
+        if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+        else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+      }
+    });
+
+    /* arrastar para baixo para minimizar */
+    (() => {
+      const handle = $('sheet-top');
+      let y0 = 0, dy = 0, t0 = 0, drag = false;
+      handle.addEventListener('pointerdown', e => {
+        if (e.target.closest('button')) return;
+        drag = true; y0 = e.clientY; dy = 0; t0 = performance.now();
+        sheet.classList.add('dragging'); handle.setPointerCapture(e.pointerId);
+      });
+      handle.addEventListener('pointermove', e => {
+        if (!drag) return;
+        dy = Math.max(0, e.clientY - y0);
+        sheet.style.transform = 'translate(-50%,' + dy + 'px)';
+      });
+      const end = () => {
+        if (!drag) return;
+        drag = false; sheet.classList.remove('dragging');
+        const v = dy / Math.max(1, performance.now() - t0);
+        if (dy > 110 || v > .6) minimizeSheet(); else sheet.style.transform = '';
+      };
+      handle.addEventListener('pointerup', end);
+      handle.addEventListener('pointercancel', end);
+    })();
+
+    /* ---------- YouTube ---------- */
+    function showVideoError() {
+      const id = tracks[current].videoId;
+      const m = $('video-msg');
+      m.innerHTML = '<div>Este vídeo não pode ser reproduzido aqui.<br><a href="https://www.youtube.com/watch?v=' + id + '" target="_blank" rel="noopener noreferrer">Assistir no YouTube ↗</a></div>';
+      m.hidden = false; setPlayingUI(false);
+    }
+    window.onYouTubeIframeAPIReady = function () {
+      player = new YT.Player('yt-player', {
+        width: '100%', height: '100%',
+        videoId: tracks[current].videoId,
+        playerVars: { rel: 0, playsinline: 1, modestbranding: 1, controls: 1, enablejsapi: 1, origin: location.origin },
+        events: {
+          onReady: () => {
+            ready = true;
+            if (started) selectTrack(current, pendingPlay);
+          },
+          onStateChange: e => {
+            if (e.data === YT.PlayerState.PLAYING) { $('video-msg').hidden = true; setPlayingUI(true); }
+            else if (e.data === YT.PlayerState.PAUSED || e.data === YT.PlayerState.CUED) setPlayingUI(false);
+            else if (e.data === YT.PlayerState.ENDED) { setPlayingUI(false); if (current < tracks.length - 1) selectTrack(current + 1, true); }
+          },
+          onError: showVideoError
+        }
+      });
+    };
+    const s = document.createElement('script'); s.src = 'https://www.youtube.com/iframe_api'; s.async = true;
+    s.onerror = () => { $('video-msg').innerHTML = '<div>Não foi possível carregar o player do YouTube.</div>'; $('video-msg').hidden = false; };
+    document.head.appendChild(s);
+
+    renderTrack();
+
+    /* ---------- Revelar ao rolar ---------- */
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } }), { threshold: .12 });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  })();
   </script>
 </body>
 </html>

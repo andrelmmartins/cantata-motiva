@@ -23,6 +23,31 @@ Ordem, nomes, intérpretes e letras seguem o livreto **Cantata Natalina 2026 –
 
 Para atualizar, edite o array `tracks` em `index.html`. Cada faixa tem `title` (apenas o nome da música), `detail` (intérprete na cantata), `videoId` (YouTube), `start`, `icon`, `tone` e `lyrics`.
 
+## Unidade Ambiental — `/ambiental`
+
+Página com o mesmo layout, em `ambiental/index.html`, seguindo o livreto **Cantata Natalina 2026 – Ambiental**:
+
+1. Terra Seca — Participação: Herlon Max Lucena
+2. É Natal — Thierry Eloy Borba
+3. O Anjo Veio Anunciar — Coral *(vídeo a definir)*
+4. Entrando em Belém — Coral
+5. A Esperança Chegando — Participação: Rodrigo Celino
+6. Aquela Estrela de Belém — Coral
+7. Gloria in Excelsis Deo — Participação: Júlia e Lucas Sampaio
+8. Melhor Presente — Participação: Maria Laura Formiga
+9. Os Reis Magos — Participação: Ana Beatriz Diniz *(vídeo a definir)*
+10. Noite Feliz — Coral
+11. Every Move I Make — Participação: Andreza Arêa Florentino
+12. Natal Todo Dia — Coral
+13. Bênçãos que Não Têm Fim — Coral
+
+- **Letras:** ficam em `ambiental/letras.txt`, no mesmo formato do PDF do livreto (`MÚSICA N: TÍTULO` + letra). Basta colar o texto de cada música abaixo do título; linhas em MAIÚSCULAS aparecem em negrito como refrão. Música sem letra mostra “Letra em breve”.
+- **Vídeos:** edite o `videoId` no array `tracks` de `ambiental/index.html`. Com `videoId` vazio, o player mostra “Vídeo em breve” e um link de busca no YouTube.
+
+## Logo
+
+`motiva-logo-canva.svg` é a logo do Motiva vetorizada a partir da imagem da capa do livreto no Canva, usada no cabeçalho das duas páginas.
+
 ## Recursos
 
 - Visual do livreto: papel creme, verde-pinho e dourado, desenhos das crianças (`presepio.webp`/`.png`), ícones coloridos por faixa.
